@@ -1,0 +1,46 @@
+D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/HDMI_tb.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/HDMI_tb.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module HDMI_TOP_tb
+
+Top level modules:
+	HDMI_TOP_tb
+
+} {} {}} D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/tmds.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/tmds.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module tmds
+
+Top level modules:
+	tmds
+
+} {} {}} D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/syncGenarator.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/syncGenarator.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module syncGenarator
+
+Top level modules:
+	syncGenarator
+
+} {} {}} D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/HDMI_TOP.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/HDMI_TOP.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module HDMI_TOP
+
+Top level modules:
+	HDMI_TOP
+
+} {} {}} D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/DCM_PLL_sim_netlist.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/DCM_PLL_sim_netlist.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module DCM_PLL
+-- Compiling module DCM_PLL_DCM_PLL_clk_wiz
+-- Compiling module glbl
+
+Top level modules:
+	DCM_PLL
+	glbl
+
+} {} {}} D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/TMDSEncode.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab26_LightGame/src/bottom_layer/TMDSEncode.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module TMDSEncode
+
+Top level modules:
+	TMDSEncode
+
+} {} {}}

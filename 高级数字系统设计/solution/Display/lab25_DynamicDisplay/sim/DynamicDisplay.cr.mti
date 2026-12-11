@@ -1,0 +1,135 @@
+D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/dog_layer.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/dog_layer.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module dog_layer
+
+Top level modules:
+	dog_layer
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/TMDSEncode.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/TMDSEncode.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module TMDSEncode
+
+Top level modules:
+	TMDSEncode
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/text_layer_32pixel.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/text_layer_32pixel.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module text_layer
+
+Top level modules:
+	text_layer
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/DynamicDisplay_tb.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/DynamicDisplay_tb.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module DynamicDisplay_tb
+
+Top level modules:
+	DynamicDisplay_tb
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom0_sim_netlist.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom0_sim_netlist.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module dog_Rom0
+-- Compiling module glbl
+
+Top level modules:
+	dog_Rom0
+	glbl
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/HzROM.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/HzROM.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module HzROM
+
+Top level modules:
+	HzROM
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/tmds.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/tmds.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module tmds
+
+Top level modules:
+	tmds
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom1_sim_netlist.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom1_sim_netlist.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module dog_Rom1
+-- Compiling module glbl
+
+Top level modules:
+	dog_Rom1
+	glbl
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom2_sim_netlist.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom2_sim_netlist.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module dog_Rom2
+-- Compiling module glbl
+
+Top level modules:
+	dog_Rom2
+	glbl
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/dog_control.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/dog_control.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module dog_control
+
+Top level modules:
+	dog_control
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom3_sim_netlist.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom3_sim_netlist.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module dog_Rom3
+-- Compiling module glbl
+
+Top level modules:
+	dog_Rom3
+	glbl
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom4_sim_netlist.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/dog_Rom4_sim_netlist.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module dog_Rom4
+-- Compiling module glbl
+
+Top level modules:
+	dog_Rom4
+	glbl
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/bg_layer.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/bg_layer.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module bg_layer
+
+Top level modules:
+	bg_layer
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/syncGenarator.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/syncGenarator.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module syncGenarator
+
+Top level modules:
+	syncGenarator
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/bgROM_sim_netlist.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/bgROM_sim_netlist.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module bgROM
+-- Compiling module glbl
+
+Top level modules:
+	bgROM
+	glbl
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/DCM_PLL_sim_netlist.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/DCM_PLL_sim_netlist.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module DCM_PLL
+-- Compiling module DCM_PLL_clk_wiz
+-- Compiling module glbl
+
+Top level modules:
+	DCM_PLL
+	glbl
+
+} {} {}} D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/Layer_Select.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab25_DynamicDisplay/src/new/Layer_Select.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module Layer_Select
+
+Top level modules:
+	Layer_Select
+
+} {} {}}

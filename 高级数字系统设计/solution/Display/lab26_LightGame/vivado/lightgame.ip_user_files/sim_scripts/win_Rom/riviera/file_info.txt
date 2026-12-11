@@ -1,0 +1,5 @@
+xpm_cdc.sv,systemverilog,xpm,../../../../../../../../../../../Xilinx/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv,incdir="C:/Xilinx/2025.2/Vivado/data/rsb/busdef"
+xpm_VCOMP.vhd,vhdl,xpm,../../../../../../../../../../../Xilinx/2025.2/Vivado/data/ip/xpm/xpm_VCOMP.vhd,incdir="C:/Xilinx/2025.2/Vivado/data/rsb/busdef"
+dist_mem_gen_v8_0.v,verilog,dist_mem_gen_v8_0_17,../../../ipstatic/simulation/dist_mem_gen_v8_0.v,incdir="C:/Xilinx/2025.2/Vivado/data/rsb/busdef"
+win_Rom.v,verilog,xil_defaultlib,../../../../lightgame.gen/sources_1/ip/win_Rom/sim/win_Rom.v,incdir="C:/Xilinx/2025.2/Vivado/data/rsb/busdef"
+glbl.v,Verilog,xil_defaultlib,glbl.v

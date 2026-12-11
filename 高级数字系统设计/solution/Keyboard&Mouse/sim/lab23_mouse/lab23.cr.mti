@@ -1,0 +1,15 @@
+D:/submit/src/lab23_mouse/ps2_mouse_interface.v {1 {vlog -work work -vopt -stats=none D:/submit/src/lab23_mouse/ps2_mouse_interface.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module ps2_mouse_interface
+
+Top level modules:
+	ps2_mouse_interface
+
+} {} {}} D:/submit/src/lab23_mouse/mouse_interterface_tb.v {1 {vlog -work work -vopt -stats=none D:/submit/src/lab23_mouse/mouse_interterface_tb.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module mouse_interterface_tb_v
+
+Top level modules:
+	mouse_interterface_tb_v
+
+} {} {}}

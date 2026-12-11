@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="bgROM_synth_1" LaunchPart="xc7a200tfbg484-1" LaunchTime="1783557921">
+  <File Type="PA-TCL" Name="bgROM.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="bgROM_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="bgROM_reports.tcl"/>
+  <File Type="RDS-RDS" Name="bgROM.vds"/>
+  <File Type="RDS-UTIL" Name="bgROM_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="bgROM_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="bgROM.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="bgROM_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="bgROM_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="BlockSrcs" RelSrcDir="$PSRCDIR/bgROM" RelGenDir="$PGENDIR/bgROM">
+    <File Path="$PSRCDIR/sources_1/ip/bgROM/bgROM.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="bgROM"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="BlockSrcs" RelSrcDir="$PSRCDIR/bgROM" RelGenDir="$PGENDIR/bgROM">
+    <File Path="$PSRCDIR/sources_1/ip/bgROM/bgROM.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="bgROM"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
+      <Desc>Vivado Synthesis Defaults</Desc>
+    </StratHandle>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

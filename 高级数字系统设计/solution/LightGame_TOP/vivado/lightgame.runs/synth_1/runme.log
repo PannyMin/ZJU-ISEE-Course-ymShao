@@ -1,0 +1,478 @@
+
+*** Running vivado
+    with args -log LightGame1.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source LightGame1.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Tue Jul 14 12:11:26 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source LightGame1.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental D:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.srcs/utils_1/imports/synth_1/LightGame1.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.srcs/utils_1/imports/synth_1/LightGame1.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top LightGame1 -part xc7a200tfbg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Device 21-403] Loading part xc7a200tfbg484-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1416
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 1331.160 ; gain = 543.191
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6901] identifier 'solver_valid' is used before its declaration [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/game_new.v:186]
+INFO: [Synth 8-11241] undeclared symbol 'EndFrame', assumed default net type 'wire' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/syncGenarator.v:36]
+INFO: [Synth 8-6157] synthesizing module 'LightGame1' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/LightGame1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DCM_PLL' [D:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.runs/synth_1/.Xil/Vivado-13072-DESKTOP-O6CBHER/realtime/DCM_PLL_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DCM_PLL' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.runs/synth_1/.Xil/Vivado-13072-DESKTOP-O6CBHER/realtime/DCM_PLL_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'syncGenarator' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/syncGenarator.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'syncGenarator' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/syncGenarator.v:5]
+INFO: [Synth 8-6157] synthesizing module 'lab26_kbd_top' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/lab26_kbd_top.v:7]
+INFO: [Synth 8-6157] synthesizing module 'ps2_interface' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/ps2_interface.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'ps2_interface' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/ps2_interface.v:7]
+INFO: [Synth 8-6157] synthesizing module 'data_process' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/data_process.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ascii_rom' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/ascii_rom.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ascii_rom' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/ascii_rom.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'data_process' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/data_process.v:6]
+INFO: [Synth 8-6157] synthesizing module 'kbd_decode' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/kbd_decode.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'kbd_decode' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/kbd_decode.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'lab26_kbd_top' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/lab26_kbd_top.v:7]
+INFO: [Synth 8-6157] synthesizing module 'ps2_mouse_interface' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/ps2_mouse_interface.v:24]
+INFO: [Synth 8-6155] done synthesizing module 'ps2_mouse_interface' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/ps2_mouse_interface.v:24]
+INFO: [Synth 8-6157] synthesizing module 'mouse_control' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/mouse_control.v:18]
+	Parameter THRESHOLD bound to: 10'sb0000011000 
+INFO: [Synth 8-6155] done synthesizing module 'mouse_control' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/mouse_control.v:18]
+INFO: [Synth 8-6157] synthesizing module 'game_process_control' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/game_new.v:1]
+INFO: [Synth 8-6157] synthesizing module 'lights_solver_optimal' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/light_solver_optimal.v:1]
+INFO: [Synth 8-226] default block is never used [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/light_solver_optimal.v:101]
+INFO: [Synth 8-6155] done synthesizing module 'lights_solver_optimal' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/light_solver_optimal.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'game_process_control' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/game_new.v:1]
+WARNING: [Synth 8-689] width (3) of port connection 'stage' does not match port width (4) of module 'game_process_control' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/LightGame1.v:122]
+WARNING: [Synth 8-689] width (1) of port connection 'hint_presses' does not match port width (5) of module 'game_process_control' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/LightGame1.v:131]
+INFO: [Synth 8-6157] synthesizing module 'display_top' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/display_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'display0' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/display0.v:1]
+INFO: [Synth 8-6157] synthesizing module 'menu_layer' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/menu_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'HzROM_Menu' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/HzROM_Menu.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'HzROM_Menu' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/HzROM_Menu.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'menu_layer' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/menu_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'title_layer' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/title_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'HzROM_Title' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/HzROM_Title.v:7]
+INFO: [Synth 8-226] default block is never used [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/HzROM_Title.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'HzROM_Title' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/HzROM_Title.v:7]
+WARNING: [Synth 8-689] width (8) of port connection 'addr' does not match port width (7) of module 'HzROM_Title' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/title_layer.v:65]
+INFO: [Synth 8-6155] done synthesizing module 'title_layer' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/title_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'border_frame' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/border_frame.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'border_frame' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/border_frame.v:1]
+INFO: [Synth 8-6157] synthesizing module 'name_layer' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/name_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'HzROM_Name' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/HzROM_Name.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'HzROM_Name' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/HzROM_Name.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'name_layer' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/name_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Layer_Select0' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/Layer_Select0.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Layer_Select0' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/Layer_Select0.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'display0' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/display0.v:1]
+INFO: [Synth 8-6157] synthesizing module 'display1' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/display1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'bottom_layer' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/bottom_layer.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'bottom_layer' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/bottom_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mid_layer' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/mid_layer.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'mid_layer' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/mid_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'top_layer' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/top_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'font_rom' [D:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.runs/synth_1/.Xil/Vivado-13072-DESKTOP-O6CBHER/realtime/font_rom_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'font_rom' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.runs/synth_1/.Xil/Vivado-13072-DESKTOP-O6CBHER/realtime/font_rom_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'win_Rom' [D:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.runs/synth_1/.Xil/Vivado-13072-DESKTOP-O6CBHER/realtime/win_Rom_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'win_Rom' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.runs/synth_1/.Xil/Vivado-13072-DESKTOP-O6CBHER/realtime/win_Rom_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'top_layer' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/top_layer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Layer_Select1' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/Layer_Select1.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Layer_Select1' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/Layer_Select1.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'display1' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/display1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'display2' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/display2.v:1]
+INFO: [Synth 8-6157] synthesizing module 'top_layer1' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/top_layer1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'HzROM_Hint' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/HzROM_Hint.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'HzROM_Hint' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/HzROM_Hint.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'top_layer1' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/top_layer1.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'display2' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/display2.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'display_top' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/display_top.v:1]
+WARNING: [Synth 8-689] width (1) of port connection 'hint_presses' does not match port width (5) of module 'display_top' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/LightGame1.v:151]
+INFO: [Synth 8-6157] synthesizing module 'tmds' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/tmds.v:1]
+INFO: [Synth 8-6157] synthesizing module 'TMDSEncode' [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/TMDSEncode.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'TMDSEncode' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/TMDSEncode.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'tmds' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/tmds.v:1]
+INFO: [Synth 8-6157] synthesizing module 'OBUFDS' [C:/Xilinx/2025.2/Vivado/scripts/rt/data/unisim_comp.v:113534]
+INFO: [Synth 8-6155] done synthesizing module 'OBUFDS' (0#1) [C:/Xilinx/2025.2/Vivado/scripts/rt/data/unisim_comp.v:113534]
+INFO: [Synth 8-6155] done synthesizing module 'LightGame1' (0#1) [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/LightGame1.v:1]
+WARNING: [Synth 8-3936] Found unconnected internal register 'c4_reg' and it is trimmed from '5' to '4' bits. [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/light_solver_optimal.v:58]
+WARNING: [Synth 8-3936] Found unconnected internal register 'c3_reg' and it is trimmed from '5' to '4' bits. [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/light_solver_optimal.v:51]
+WARNING: [Synth 8-3936] Found unconnected internal register 'c2_reg' and it is trimmed from '5' to '4' bits. [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/light_solver_optimal.v:44]
+WARNING: [Synth 8-3936] Found unconnected internal register 'c1_reg' and it is trimmed from '5' to '4' bits. [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/light_solver_optimal.v:37]
+WARNING: [Synth 8-7129] Port hint_presses[4] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_presses[3] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_presses[2] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_presses[1] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_presses[0] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_valid in module display2 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1479.574 ; gain = 691.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1479.574 ; gain = 691.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1479.574 ; gain = 691.605
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 1479.574 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.gen/sources_1/ip/font_rom/font_rom/font_rom_in_context.xdc] for cell 'dis_top_inst/dis1_inst/top_inst/u_font_rom'
+Finished Parsing XDC File [d:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.gen/sources_1/ip/font_rom/font_rom/font_rom_in_context.xdc] for cell 'dis_top_inst/dis1_inst/top_inst/u_font_rom'
+Parsing XDC File [d:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.gen/sources_1/ip/DCM_PLL/DCM_PLL/DCM_PLL_in_context.xdc] for cell 'DCM_INST'
+Finished Parsing XDC File [d:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.gen/sources_1/ip/DCM_PLL/DCM_PLL/DCM_PLL_in_context.xdc] for cell 'DCM_INST'
+Parsing XDC File [d:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.gen/sources_1/ip/win_Rom/win_Rom/win_Rom_in_context.xdc] for cell 'dis_top_inst/dis1_inst/top_inst/u_win_rom'
+Finished Parsing XDC File [d:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.gen/sources_1/ip/win_Rom/win_Rom/win_Rom_in_context.xdc] for cell 'dis_top_inst/dis1_inst/top_inst/u_win_rom'
+Parsing XDC File [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/lightgame.xdc]
+Finished Parsing XDC File [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/lightgame.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/sym/DigitalSystem/lab26_LightGame/lightgame_0713/lightgame.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/LightGame1_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/LightGame1_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1552.762 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  OBUFDS => OBUFDS: 4 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1552.762 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:13 . Memory (MB): peak = 1552.762 ; gain = 764.793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a200tfbg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:13 . Memory (MB): peak = 1552.762 ; gain = 764.793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:05 ; elapsed = 00:00:13 . Memory (MB): peak = 1552.762 ; gain = 764.793
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ps2_interface'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'data_process'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ps2_mouse_interface'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   START |                              000 |                              000
+               PS2_CLK_H |                              001 |                              001
+        FALL_EDGE_MARKER |                              010 |                              010
+               PS2_CLK_L |                              011 |                              011
+        RISE_EDGE_MARKER |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ps2_interface'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 S_RESET |                          0000001 |                              000
+                  S_WAIT |                          0000010 |                              001
+              S_EXTENDED |                          0000100 |                              010
+              S_RELEASED |                          0001000 |                              011
+               S_SHIFTON |                          0010000 |                              100
+               S_DATAOUT |                          0100000 |                              101
+               S_SIGNCLR |                          1000000 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'data_process'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 S_START |                      00000000001 |                             0000
+            S_HOLD_CLK_L |                      00000000010 |                             0001
+              S_TRANSMIT |                      00000000100 |                             0010
+           S_WAIT_ACKBIT |                      00000001000 |                             0011
+         S_WAIT_RESPONSE |                      00000010000 |                             0100
+          S_ERROR_NO_ACK |                      00000100000 |                             1010
+         S_RECEIVE_START |                      00001000000 |                             0110
+                S_GATHER |                      00010000000 |                             0111
+                S_VERIFY |                      00100000000 |                             1000
+           S_DATA_OUTPUT |                      01000000000 |                             1001
+             S_ERROR_ACK |                      10000000000 |                             0101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'ps2_mouse_interface'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:15 . Memory (MB): peak = 1552.762 ; gain = 764.793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 2     
+	   3 Input   12 Bit       Adders := 3     
+	   2 Input   11 Bit       Adders := 12    
+	   4 Input   11 Bit       Adders := 2     
+	   3 Input   11 Bit       Adders := 5     
+	   2 Input   10 Bit       Adders := 21    
+	   3 Input   10 Bit       Adders := 7     
+	   2 Input    9 Bit       Adders := 13    
+	   3 Input    9 Bit       Adders := 6     
+	   2 Input    8 Bit       Adders := 8     
+	   5 Input    8 Bit       Adders := 3     
+	   3 Input    8 Bit       Adders := 9     
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 4     
+	   2 Input    5 Bit       Adders := 1     
+	  25 Input    5 Bit       Adders := 1     
+	   4 Input    5 Bit       Adders := 2     
+	   3 Input    5 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 11    
+	   8 Input    4 Bit       Adders := 9     
+	   2 Input    3 Bit       Adders := 4     
++---XORs : 
+	   2 Input     25 Bit         XORs := 1     
+	   3 Input      1 Bit         XORs := 19    
+	   2 Input      1 Bit         XORs := 96    
+	   4 Input      1 Bit         XORs := 15    
+	   5 Input      1 Bit         XORs := 8     
++---XORs : 
+	                9 Bit    Wide XORs := 1     
+	                8 Bit    Wide XORs := 3     
++---Registers : 
+	               33 Bit    Registers := 1     
+	               25 Bit    Registers := 5     
+	               11 Bit    Registers := 2     
+	               10 Bit    Registers := 8     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 7     
+	                6 Bit    Registers := 2     
+	                5 Bit    Registers := 3     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 7     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 45    
++---Multipliers : 
+	               3x32  Multipliers := 1     
++---ROMs : 
+	                    ROMs := 3     
++---Muxes : 
+	   3 Input   33 Bit        Muxes := 1     
+	   2 Input   25 Bit        Muxes := 7     
+	   2 Input   24 Bit        Muxes := 5     
+	   2 Input   12 Bit        Muxes := 2     
+	  11 Input   11 Bit        Muxes := 1     
+	   2 Input   11 Bit        Muxes := 7     
+	   2 Input   10 Bit        Muxes := 11    
+	   6 Input   10 Bit        Muxes := 3     
+	   2 Input    9 Bit        Muxes := 7     
+	   2 Input    8 Bit        Muxes := 48    
+	   4 Input    8 Bit        Muxes := 7     
+	   7 Input    7 Bit        Muxes := 1     
+	   3 Input    7 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 2     
+	   4 Input    7 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 7     
+	   2 Input    5 Bit        Muxes := 9     
+	  11 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 9     
+	   5 Input    4 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 34    
+	   3 Input    3 Bit        Muxes := 1     
+	   8 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 3     
+	   4 Input    2 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 90    
+	   5 Input    1 Bit        Muxes := 4     
+	   7 Input    1 Bit        Muxes := 2     
+	  11 Input    1 Bit        Muxes := 5     
+	  15 Input    1 Bit        Muxes := 21    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 740 (col length:100)
+BRAMs: 730 (col length: RAMB18 100 RAMB36 50)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port hint_presses[4] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_presses[3] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_presses[2] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_presses[1] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_presses[0] in module top_layer1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hint_valid in module display2 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:33 . Memory (MB): peak = 1778.945 ; gain = 990.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+--------------------------+---------------+----------------+
+|Module Name | RTL Object               | Depth x Width | Implemented As | 
++------------+--------------------------+---------------+----------------+
+|menu_layer  | HzROM_Menu_inst/dout_reg | 256x8         | Block RAM      | 
+|title_layer | Title_inst/dout_reg      | 128x8         | Block RAM      | 
+|top_layer1  | u_hint_rom/dout_reg      | 256x8         | Block RAM      | 
++------------+--------------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:38 . Memory (MB): peak = 1778.945 ; gain = 990.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:43 . Memory (MB): peak = 1918.672 ; gain = 1130.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance dis_top_inst/dis0_inst/menu_inst/HzROM_Menu_inst/dout_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dis_top_inst/dis0_inst/title_inst/Title_inst/dout_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dis_top_inst/dis2_inst/top1_inst/u_hint_rom/dout_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:45 . Memory (MB): peak = 1928.738 ; gain = 1140.770
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:48 . Memory (MB): peak = 2006.789 ; gain = 1218.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:48 . Memory (MB): peak = 2006.789 ; gain = 1218.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:48 . Memory (MB): peak = 2006.789 ; gain = 1218.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:48 . Memory (MB): peak = 2006.789 ; gain = 1218.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:48 . Memory (MB): peak = 2013.746 ; gain = 1225.777
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:48 . Memory (MB): peak = 2013.746 ; gain = 1225.777
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |DCM_PLL       |         1|
+|2     |font_rom      |         1|
+|3     |win_Rom       |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |DCM_PLL  |     1|
+|2     |font_rom |     1|
+|3     |win_Rom  |     1|
+|4     |CARRY4   |   416|
+|5     |LUT1     |   246|
+|6     |LUT2     |   664|
+|7     |LUT3     |   407|
+|8     |LUT4     |   503|
+|9     |LUT5     |   552|
+|10    |LUT6     |  1133|
+|11    |MUXF7    |    17|
+|12    |MUXF8    |     1|
+|13    |RAMB18E1 |     3|
+|16    |FDCE     |   127|
+|17    |FDPE     |    30|
+|18    |FDRE     |   260|
+|19    |FDSE     |    49|
+|20    |IBUF     |     1|
+|21    |IOBUF    |     2|
+|22    |OBUFDS   |     4|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:48 . Memory (MB): peak = 2013.746 ; gain = 1225.777
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 6 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:46 . Memory (MB): peak = 2013.746 ; gain = 1152.590
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:48 . Memory (MB): peak = 2013.746 ; gain = 1225.777
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.092 . Memory (MB): peak = 2018.910 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 443 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2029.191 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 6 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 4 instances
+
+Synth Design complete | Checksum: 7e1decd7
+INFO: [Common 17-83] Releasing license: Synthesis
+105 Infos, 21 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:55 . Memory (MB): peak = 2029.191 ; gain = 1476.285
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2029.191 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/sym/DigitalSystem/lab26_LightGame/vivado1/lightgame.runs/synth_1/LightGame1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file LightGame1_utilization_synth.rpt -pb LightGame1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Jul 14 12:12:27 2026...

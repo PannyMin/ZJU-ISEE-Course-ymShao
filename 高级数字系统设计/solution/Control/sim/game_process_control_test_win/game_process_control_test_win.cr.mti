@@ -1,0 +1,15 @@
+D:/lightlight/src/game_process_control_test_win/game_process_control.v {1 {vlog -work work -vopt -stats=none D:/lightlight/src/game_process_control_test_win/game_process_control.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module game_process_control
+
+Top level modules:
+	game_process_control
+
+} {} {}} D:/lightlight/src/game_process_control_test_win/game_process_control_tb.v {1 {vlog -work work -vopt -stats=none D:/lightlight/src/game_process_control_test_win/game_process_control_tb.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module game_process_control_tb
+
+Top level modules:
+	game_process_control_tb
+
+} {} {}}

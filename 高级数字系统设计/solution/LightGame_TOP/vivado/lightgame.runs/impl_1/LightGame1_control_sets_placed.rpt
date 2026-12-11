@@ -1,0 +1,110 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Jul 14 12:13:18 2026
+| Host         : DESKTOP-O6CBHER running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file LightGame1_control_sets_placed.rpt
+| Design       : LightGame1
+| Device       : xc7a200t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    32 |
+|    Minimum number of control sets                        |    32 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   118 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    32 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     7 |
+| >= 6 to < 8        |     4 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     4 |
+| >= 12 to < 14      |     2 |
+| >= 14 to < 16      |     2 |
+| >= 16              |    11 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              38 |           31 |
+| No           | No                    | Yes                    |              60 |           21 |
+| No           | Yes                   | No                     |              69 |           35 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |              97 |           32 |
+| Yes          | Yes                   | No                     |             210 |           78 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-------------------------+------------------------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+|       Clock Signal      |                        Enable Signal                       |               Set/Reset Signal              | Slice Load Count | Bel Load Count | Bels / Slice |
++-------------------------+------------------------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+|  DCM_INST/inst/clk_out1 |                                                            | control_inst/u_lights_solver_optimal/reset0 |                1 |              1 |         1.00 |
+|  DCM_INST/inst/clk_out1 |                                                            | sync_inst/PosX_reg_reg[7]_7                 |                2 |              4 |         2.00 |
+|  DCM_INST/inst/clk_out1 | control_inst/StageUp                                       | control_inst/stage[3]_i_1_n_0               |                2 |              4 |         2.00 |
+|  DCM_INST/inst/clk_out1 | control_inst/current_state[3]_i_1_n_0                      | reset_IBUF                                  |                2 |              4 |         2.00 |
+|  DCM_INST/inst/clk_out1 | kb_inst/u_if/q[10]_i_1_n_0                                 | kb_inst/u_if/bit_cnt0                       |                1 |              4 |         4.00 |
+|  DCM_INST/inst/clk_out1 |                                                            | sync_inst/PosX_reg_reg[7]_10                |                2 |              5 |         2.50 |
+|  DCM_INST/inst/clk_out1 | mouse_inst/q[9]_i_1_n_0                                    | reset_IBUF                                  |                1 |              5 |         5.00 |
+|  DCM_INST/inst/clk_out1 | control_inst/u_lights_solver_optimal/pat0                  | control_inst/u_lights_solver_optimal/reset0 |                2 |              5 |         2.50 |
+|  DCM_INST/inst/clk_out1 |                                                            | control_inst/R                              |                2 |              6 |         3.00 |
+|  DCM_INST/inst/clk_out1 | mouse_inst/sr_en                                           | mouse_inst/bit_cnt0                         |                2 |              6 |         3.00 |
+|  DCM_INST/inst/clk_out1 | control_inst/check_cnt[5]_i_1_n_0                          | reset_IBUF                                  |                2 |              6 |         3.00 |
+|  DCM_INST/inst/clk_out1 | kb_inst/u_dp/FSM_onehot_state[6]_i_1_n_0                   | reset_IBUF                                  |                2 |              7 |         3.50 |
+|  DCM_INST/inst/clk_out1 |                                                            | sync_inst/q[7]_i_4__0_0                     |                5 |              8 |         1.60 |
+|  DCM_INST/inst/clk_out1 |                                                            | sync_inst/PosY_reg_reg[9]_1                 |                4 |             10 |         2.50 |
+|  DCM_INST/inst/clk_out1 | kb_inst/u_if/q[10]_i_1_n_0                                 | reset_IBUF                                  |                3 |             10 |         3.33 |
+|  DCM_INST/inst/clk_out1 | kb_inst/u_if/sel                                           | kb_inst/u_if/timer_cnt0                     |                4 |             11 |         2.75 |
+|  DCM_INST/inst/clk_out1 | mouse_inst/FSM_onehot_state[10]_i_1_n_0                    | reset_IBUF                                  |                6 |             11 |         1.83 |
+|  DCM_INST/inst/clk_out1 | mouse_ctrl/acc_x[0]_i_1_n_0                                | reset_IBUF                                  |                3 |             12 |         4.00 |
+|  DCM_INST/inst/clk_out1 | mouse_ctrl/acc_y[0]_i_1_n_0                                | reset_IBUF                                  |                3 |             12 |         4.00 |
+|  DCM_INST/inst/clk_out1 | sync_inst/EndLine                                          | sync_inst/PosY_reg[9]_i_1_n_0               |                8 |             15 |         1.88 |
+|  DCM_INST/inst/clk_out1 | mouse_inst/sel                                             | mouse_inst/timer0                           |                4 |             15 |         3.75 |
+|  DCM_INST/inst/clk_out1 |                                                            | sync_inst/PosX_reg[9]_i_1_n_0               |               14 |             17 |         1.21 |
+|  DCM_INST/inst/clk_out1 | mouse_inst/FSM_onehot_state[9]_i_1_n_0                     | reset_IBUF                                  |                9 |             21 |         2.33 |
+|  DCM_INST/inst/clk_out1 | sync_inst/DE                                               | reset_IBUF                                  |                6 |             24 |         4.00 |
+|  DCM_INST/inst/clk_out1 | control_inst/u_lights_solver_optimal/light_old[24]_i_1_n_0 | control_inst/u_lights_solver_optimal/reset0 |                4 |             25 |         6.25 |
+|  DCM_INST/inst/clk_out1 | control_inst/light[24]_i_1_n_0                             | reset_IBUF                                  |               13 |             25 |         1.92 |
+|  DCM_INST/inst/clk_out1 | control_inst/u_lights_solver_optimal/solution[24]_i_1_n_0  | control_inst/u_lights_solver_optimal/reset0 |               11 |             26 |         2.36 |
+|  DCM_INST/inst/clk_out1 | mouse_inst/sr_en                                           | mouse_inst/q[32]_i_1_n_0                    |               11 |             28 |         2.55 |
+|  DCM_INST/inst/clk_out1 | control_inst/u_lights_solver_optimal/best_press_count[0]   | control_inst/u_lights_solver_optimal/reset0 |               11 |             31 |         2.82 |
+|  DCM_INST/inst/clk_out2 |                                                            | reset_IBUF                                  |               10 |             34 |         3.40 |
+|  DCM_INST/inst/clk_out1 |                                                            |                                             |               31 |             38 |         1.23 |
+|  DCM_INST/inst/clk_out1 |                                                            | reset_IBUF                                  |               16 |             44 |         2.75 |
++-------------------------+------------------------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+
+

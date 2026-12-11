@@ -1,0 +1,311 @@
+
+*** Running vivado
+    with args -log HDMI.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source HDMI.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Tue Jul  7 09:56:09 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source HDMI.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental D:/sym/DigitalSystem/lab21_HDMI/vivado/HDMI.srcs/utils_1/imports/synth_1/HDMI.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/sym/DigitalSystem/lab21_HDMI/vivado/HDMI.srcs/utils_1/imports/synth_1/HDMI.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top HDMI -part xc7a200tfbg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Device 21-403] Loading part xc7a200tfbg484-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 10992
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 1330.414 ; gain = 542.141
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'EndFrame', assumed default net type 'wire' [D:/sym/DigitalSystem/lab21_HDMI/src/syncGenarator.v:36]
+INFO: [Synth 8-6157] synthesizing module 'HDMI' [D:/sym/DigitalSystem/lab21_HDMI/src/HDMI.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DCM_PLL' [D:/sym/DigitalSystem/lab21_HDMI/vivado/HDMI.runs/synth_1/.Xil/Vivado-10200-DESKTOP-O6CBHER/realtime/DCM_PLL_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DCM_PLL' (0#1) [D:/sym/DigitalSystem/lab21_HDMI/vivado/HDMI.runs/synth_1/.Xil/Vivado-10200-DESKTOP-O6CBHER/realtime/DCM_PLL_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'syncGenarator' [D:/sym/DigitalSystem/lab21_HDMI/src/syncGenarator.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'syncGenarator' (0#1) [D:/sym/DigitalSystem/lab21_HDMI/src/syncGenarator.v:5]
+INFO: [Synth 8-6157] synthesizing module 'VGAsignal' [D:/sym/DigitalSystem/lab21_HDMI/src/VAGsignal.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'VGAsignal' (0#1) [D:/sym/DigitalSystem/lab21_HDMI/src/VAGsignal.v:1]
+INFO: [Synth 8-6157] synthesizing module 'tmds' [D:/sym/DigitalSystem/lab21_HDMI/src/tmds.v:1]
+INFO: [Synth 8-6157] synthesizing module 'NumCnt' [D:/sym/DigitalSystem/lab21_HDMI/src/NumCnt.v:1]
+INFO: [Synth 8-226] default block is never used [D:/sym/DigitalSystem/lab21_HDMI/src/NumCnt.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'NumCnt' (0#1) [D:/sym/DigitalSystem/lab21_HDMI/src/NumCnt.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MinTransform' [D:/sym/DigitalSystem/lab21_HDMI/src/MinTransform.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'MinTransform' (0#1) [D:/sym/DigitalSystem/lab21_HDMI/src/MinTransform.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DCbalance' [D:/sym/DigitalSystem/lab21_HDMI/src/DCbalance.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'DCbalance' (0#1) [D:/sym/DigitalSystem/lab21_HDMI/src/DCbalance.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'tmds' (0#1) [D:/sym/DigitalSystem/lab21_HDMI/src/tmds.v:1]
+INFO: [Synth 8-6157] synthesizing module 'OBUFDS' [C:/Xilinx/2025.2/Vivado/scripts/rt/data/unisim_comp.v:113534]
+INFO: [Synth 8-6155] done synthesizing module 'OBUFDS' (0#1) [C:/Xilinx/2025.2/Vivado/scripts/rt/data/unisim_comp.v:113534]
+INFO: [Synth 8-6155] done synthesizing module 'HDMI' (0#1) [D:/sym/DigitalSystem/lab21_HDMI/src/HDMI.v:1]
+WARNING: [Synth 8-7129] Port num0d[3] in module MinTransform is either unconnected or has no load
+WARNING: [Synth 8-7129] Port num0d[2] in module MinTransform is either unconnected or has no load
+WARNING: [Synth 8-7129] Port num0d[1] in module MinTransform is either unconnected or has no load
+WARNING: [Synth 8-7129] Port num0d[0] in module MinTransform is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosX[9] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosX[8] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosX[7] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosX[5] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosX[4] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosX[3] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosX[2] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosX[1] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosX[0] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosY[8] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosY[7] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosY[5] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosY[4] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosY[3] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosY[2] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosY[1] in module VGAsignal is either unconnected or has no load
+WARNING: [Synth 8-7129] Port PosY[0] in module VGAsignal is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1451.824 ; gain = 663.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1451.824 ; gain = 663.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1451.824 ; gain = 663.551
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1451.824 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/sym/DigitalSystem/lab21_HDMI/vivado/HDMI.gen/sources_1/ip/DCM_PLL/DCM_PLL/DCM_PLL_in_context.xdc] for cell 'DCM_INST'
+Finished Parsing XDC File [d:/sym/DigitalSystem/lab21_HDMI/vivado/HDMI.gen/sources_1/ip/DCM_PLL/DCM_PLL/DCM_PLL_in_context.xdc] for cell 'DCM_INST'
+Parsing XDC File [D:/sym/DigitalSystem/lab21_HDMI/src/HDMI.xdc]
+Finished Parsing XDC File [D:/sym/DigitalSystem/lab21_HDMI/src/HDMI.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/sym/DigitalSystem/lab21_HDMI/src/HDMI.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/HDMI_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/HDMI_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1530.297 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  OBUFDS => OBUFDS: 4 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1530.297 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:14 . Memory (MB): peak = 1530.297 ; gain = 742.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a200tfbg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:14 . Memory (MB): peak = 1530.297 ; gain = 742.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:14 . Memory (MB): peak = 1530.297 ; gain = 742.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:14 . Memory (MB): peak = 1530.297 ; gain = 742.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 3     
+	   2 Input    9 Bit       Adders := 1     
+	   3 Input    5 Bit       Adders := 6     
+	   5 Input    5 Bit       Adders := 3     
+	   4 Input    5 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 3     
++---XORs : 
+	   2 Input      1 Bit         XORs := 42    
++---Registers : 
+	               10 Bit    Registers := 8     
+	                5 Bit    Registers := 3     
+	                4 Bit    Registers := 3     
++---Muxes : 
+	   2 Input   10 Bit        Muxes := 9     
+	   4 Input   10 Bit        Muxes := 3     
+	   2 Input    9 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 3     
+	   2 Input    5 Bit        Muxes := 15    
+	   2 Input    4 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 740 (col length:100)
+BRAMs: 730 (col length: RAMB18 100 RAMB36 50)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:18 . Memory (MB): peak = 1530.297 ; gain = 742.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+------------------------------------+---------------+----------------+
+|Module Name | RTL Object                         | Depth x Width | Implemented As | 
++------------+------------------------------------+---------------+----------------+
+|NumCnt      | num0d                              | 256x4         | LUT            | 
+|NumCnt      | num1d                              | 256x4         | LUT            | 
+|HDMI        | tmds_blue_inst/NumCnt_inst2/num1d  | 256x4         | LUT            | 
+|HDMI        | tmds_blue_inst/NumCnt_inst2/num0d  | 256x4         | LUT            | 
+|HDMI        | tmds_green_inst/NumCnt_inst2/num1d | 256x4         | LUT            | 
+|HDMI        | tmds_green_inst/NumCnt_inst2/num0d | 256x4         | LUT            | 
+|HDMI        | tmds_red_inst/NumCnt_inst2/num1d   | 256x4         | LUT            | 
+|HDMI        | tmds_red_inst/NumCnt_inst2/num0d   | 256x4         | LUT            | 
+|HDMI        | tmds_blue_inst/NumCnt_inst1/num1d  | 256x4         | LUT            | 
++------------+------------------------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:23 . Memory (MB): peak = 1657.762 ; gain = 869.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:24 . Memory (MB): peak = 1720.590 ; gain = 932.316
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:25 . Memory (MB): peak = 1728.906 ; gain = 940.633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:29 . Memory (MB): peak = 1932.406 ; gain = 1144.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:29 . Memory (MB): peak = 1932.406 ; gain = 1144.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:29 . Memory (MB): peak = 1932.406 ; gain = 1144.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:29 . Memory (MB): peak = 1932.406 ; gain = 1144.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:29 . Memory (MB): peak = 1932.406 ; gain = 1144.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:29 . Memory (MB): peak = 1932.406 ; gain = 1144.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |DCM_PLL       |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |DCM_PLL |     1|
+|2     |LUT1    |     5|
+|3     |LUT2    |    12|
+|4     |LUT3    |    10|
+|5     |LUT4    |    28|
+|6     |LUT5    |    23|
+|7     |LUT6    |    31|
+|8     |MUXF7   |     1|
+|9     |FDCE    |    56|
+|10    |FDRE    |    20|
+|11    |IBUF    |     1|
+|12    |OBUFDS  |     4|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:29 . Memory (MB): peak = 1932.406 ; gain = 1144.133
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:27 . Memory (MB): peak = 1932.406 ; gain = 1065.660
+Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:29 . Memory (MB): peak = 1932.406 ; gain = 1144.133
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1932.406 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1947.848 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 4 instances
+
+Synth Design complete | Checksum: ff59bda7
+INFO: [Common 17-83] Releasing license: Synthesis
+43 Infos, 21 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:35 . Memory (MB): peak = 1947.848 ; gain = 1395.547
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1947.848 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/sym/DigitalSystem/lab21_HDMI/vivado/HDMI.runs/synth_1/HDMI.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file HDMI_utilization_synth.rpt -pb HDMI_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Jul  7 09:56:52 2026...

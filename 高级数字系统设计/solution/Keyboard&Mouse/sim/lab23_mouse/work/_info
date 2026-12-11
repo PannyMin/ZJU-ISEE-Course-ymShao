@@ -1,0 +1,66 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/modeltech64_2020.4/examples
+T_opt
+!s110 1783994373
+V6iXd^O9WUXReOQ1PZKAlo1
+04 23 4 work mouse_interterface_tb_v fast 0
+=1-6c3c8c2a3bce-6a559805-236-848
+o-quiet -auto_acc_if_foreign -work work +acc
+Z0 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+vmouse_interterface_tb_v
+Z1 !s110 1783994344
+!i10b 1
+!s100 WZ`T:4dLO65GFFd4JGgYf1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+INJkG_5ID?U=bkPB^MlHdl1
+Z3 dD:/submit/sim/lab23_mouse
+w1782721260
+8D:/submit/src/lab23_mouse/mouse_interterface_tb.v
+FD:/submit/src/lab23_mouse/mouse_interterface_tb.v
+!i122 0
+L0 13 98
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z6 !s108 1783994344.000000
+!s107 D:/submit/src/lab23_mouse/mouse_interterface_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/submit/src/lab23_mouse/mouse_interterface_tb.v|
+!i113 0
+Z7 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R0
+vps2_mouse_interface
+R1
+!i10b 1
+!s100 :SQ[cFZoH^HEO<lQ<3nh_2
+R2
+IGCbE[d7cjk^K@4oXDFkM82
+R3
+w1783927956
+8D:/submit/src/lab23_mouse/ps2_mouse_interface.v
+FD:/submit/src/lab23_mouse/ps2_mouse_interface.v
+!i122 1
+L0 24 223
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/submit/src/lab23_mouse/ps2_mouse_interface.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/submit/src/lab23_mouse/ps2_mouse_interface.v|
+!i113 0
+R7
+R0

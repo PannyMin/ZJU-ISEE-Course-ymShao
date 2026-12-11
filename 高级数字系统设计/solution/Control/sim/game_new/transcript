@@ -1,0 +1,55 @@
+# Reading D:/modelsim/tcl/vsim/pref.tcl
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# OpenFile D:/lightlight/sim/game_new/game_new.mpf
+# Loading project game_new
+vsim work._opt
+# vsim -gui D:\lightlight\sim\game_new\game_new.mpf 
+# Start time: 14:04:45 on Jul 14,2026
+# ** Warning: (vsim-1963) Explicit invocation on automatically named optimized design "_opt" will not cause it to be locked.
+# 
+# Loading work.game_process_control_tb(fast)
+# Loading work.game_process_control(fast)
+# Loading work.lights_solver_optimal(fast)
+add wave -position insertpoint sim:/game_process_control_tb/*
+run -all
+# 
+# [状态] 系统复位完成，当前处于主菜单。验证菜单上下选择：
+# 
+# [状态] 选择经典模式，按下回车进入游戏：
+# 
+# [状态] 当前处于 Level 0，按下H键开启解算器提示：
+# >> 此时解算矩阵 hint_mask = 0000000000000000000000000 
+# 
+# [状态] 移动光标至中心点 (2,2) 并按下回车翻灯：
+# 
+# [状态] 当前关卡已全灭，按下回车跳转至 Level 1：
+# 
+# [状态] 模拟在 Level 1 游戏中按下 ESC 键退出：
+# 
+# [状态] 重新回到菜单，向下选择肉鸽模式并进入：
+# >> 正在通过 S_CHECK 验证状态...
+# [失败] 状态机未能正常进入游戏，当前状态编码为: 13
+# 
+# [状态] 在肉鸽模式随机盘面下，按下H键开启提示：
+# [失败] 提示未生效或解算器认为该盘面无解（检查逆向矩阵组合逻辑是否有误）
+# 
+# ======= 仿真结束 =======
+# ** Note: $stop    : D:/lightlight/src/game_optimal/game_new_tb.v(176)
+#    Time: 7260 ns  Iteration: 0  Instance: /game_process_control_tb
+# Break in Module game_process_control_tb at D:/lightlight/src/game_optimal/game_new_tb.v line 176
+# Causality operation skipped due to absence of debug database file
+# End time: 14:23:28 on Jul 14,2026, Elapsed time: 0:18:43
+# Errors: 0, Warnings: 2

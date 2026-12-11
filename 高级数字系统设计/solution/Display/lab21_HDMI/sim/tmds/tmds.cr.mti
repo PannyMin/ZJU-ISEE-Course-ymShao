@@ -1,0 +1,15 @@
+D:/sym/DigitalSystem/lab21_HDMI/src/tmds/tmds_tb.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab21_HDMI/src/tmds/tmds_tb.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module tmds_tb
+
+Top level modules:
+	tmds_tb
+
+} {} {}} D:/sym/DigitalSystem/lab21_HDMI/src/tmds/TMDSEncode.v {1 {vlog -work work -vopt -stats=none D:/sym/DigitalSystem/lab21_HDMI/src/tmds/TMDSEncode.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module TMDSEncode
+
+Top level modules:
+	TMDSEncode
+
+} {} {}}

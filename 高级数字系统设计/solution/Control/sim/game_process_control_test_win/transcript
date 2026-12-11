@@ -1,0 +1,34 @@
+# Reading D:/modelsim/tcl/vsim/pref.tcl
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# OpenFile D:/lightlight/sim/game_process_control_test_win/game_process_control_test_win.mpf
+# Loading project game_process_control_test_win
+vsim work._opt
+# vsim -gui D:\lightlight\sim\game_process_control_test_win\game_process_control_test_win.mpf 
+# Start time: 14:38:59 on Jul 05,2026
+# ** Warning: (vsim-1963) Explicit invocation on automatically named optimized design "_opt" will not cause it to be locked.
+# 
+# Loading work.game_process_control_tb(fast)
+# Loading work.game_process_control(fast)
+add wave -position insertpoint sim:/game_process_control_tb/*
+run -continue
+run -all
+# Hacking system... Skipping levels...
+# ** Note: $stop    : D:/lightlight/src/game_process_control_test_win/game_process_control_tb.v(132)
+#    Time: 7280 ns  Iteration: 0  Instance: /game_process_control_tb
+# Break in Module game_process_control_tb at D:/lightlight/src/game_process_control_test_win/game_process_control_tb.v line 132
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf D:/lightlight/sim/game_process_control_test_win/wave.do
+# End time: 14:39:23 on Jul 05,2026, Elapsed time: 0:00:24
+# Errors: 0, Warnings: 1

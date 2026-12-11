@@ -1,0 +1,58 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/modelsim/examples
+T_opt
+!s110 1783232890
+VT4[G^1J@bRB_Uoec4eEVi0
+04 23 4 work game_process_control_tb fast 0
+=1-b025aa5bad67-6a49f97a-2a0-3380
+o-quiet -auto_acc_if_foreign -work work +acc
+n@_opt
+OL;O;10.4;61
+vgame_process_control
+Z0 !s110 1783232885
+!i10b 1
+!s100 [SUBVLg09LSk7[_fUn8VZ3
+Ie74cF<ZOWFk]`aE_T9kUl3
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dD:/lightlight/sim/game_process_control
+w1783232808
+8D:/lightlight/src/game_process_control/game_process_control.v
+FD:/lightlight/src/game_process_control/game_process_control.v
+L0 1
+Z3 OL;L;10.4;61
+r1
+!s85 0
+31
+!s108 1783232885.004000
+!s107 D:/lightlight/src/game_process_control/game_process_control.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/lightlight/src/game_process_control/game_process_control.v|
+!i113 0
+Z4 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vgame_process_control_tb
+R0
+!i10b 1
+!s100 ?gmLMcf^NUlEe:XfnC]><0
+I6Pd5P5I9o<X0SBgD^kI>m3
+R1
+R2
+w1783232790
+8D:/lightlight/src/game_process_control/game_process_control_tb.v
+FD:/lightlight/src/game_process_control/game_process_control_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1783232885.040000
+!s107 D:/lightlight/src/game_process_control/game_process_control_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/lightlight/src/game_process_control/game_process_control_tb.v|
+!i113 0
+R4

@@ -1,0 +1,15 @@
+D:/lightlight/src/vga_sync/vga_sync.v {1 {vlog -work work -vopt -stats=none D:/lightlight/src/vga_sync/vga_sync.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module vga_sync
+
+Top level modules:
+	vga_sync
+
+} {} {}} D:/lightlight/src/vga_sync/vga_sync_tb.v {1 {vlog -work work -vopt -stats=none {D:\lightlight\src\vga_sync\vga_sync_tb.v}
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module vga_sync_tb
+
+Top level modules:
+	vga_sync_tb
+
+} {} {}}

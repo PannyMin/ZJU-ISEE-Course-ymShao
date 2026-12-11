@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a200tfbg484-1" LaunchTime="1783389367">
+  <File Type="ROUTE-BLACKBOX-DCP" Name="HDMI_routed_bb.dcp"/>
+  <File Type="OPT-UTIL" Name="HDMI_utilization_opted.rpt"/>
+  <File Type="ROUTE-PWR" Name="HDMI_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="HDMI.tcl"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="HDMI_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="HDMI_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="HDMI_power_summary_routed.pb"/>
+  <File Type="OPT-RQA-PB" Name="HDMI_rqa_opted.pb"/>
+  <File Type="REPORTS-TCL" Name="HDMI_reports.tcl"/>
+  <File Type="ROUTE-TIMING-PB" Name="HDMI_timing_summary_routed.pb"/>
+  <File Type="OPT-UTIL-PB" Name="HDMI_utilization_opted.pb"/>
+  <File Type="OPT-DCP" Name="HDMI_opt.dcp"/>
+  <File Type="OPT-DRC" Name="HDMI_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="HDMI.hwdef"/>
+  <File Type="OPT-TIMING" Name="HDMI_timing_summary_opted.rpt"/>
+  <File Type="PWROPT-DCP" Name="HDMI_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="HDMI_drc_pwropted.rpt"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="HDMI.nts"/>
+  <File Type="PWROPT-TIMING" Name="HDMI_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="HDMI_placed.dcp"/>
+  <File Type="PLACE-IO" Name="HDMI_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="HDMI_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="HDMI_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="HDMI_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="HDMI_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="HDMI_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="HDMI_incremental_reuse_pre_placed.rpt"/>
+  <File Type="NOC_SOLUTION_FILE" Name="HDMI.ncr"/>
+  <File Type="PLACE-TIMING" Name="HDMI_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="HDMI_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="HDMI_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="HDMI_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="HDMI_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="HDMI_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="HDMI_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="HDMI_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-UTIL" Name="HDMI_utilization_routed.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="HDMI_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="HDMI_routed.dcp"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="HDMI_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="HDMI_utilization_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="HDMI_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="HDMI_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="HDMI_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="HDMI_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="HDMI_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="HDMI_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-RQS-PB" Name="HDMI_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="HDMI_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="HDMI_route_status.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="HDMI_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="HDMI_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="HDMI_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="HDMI_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="HDMI_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="HDMI_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="HDMI_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="HDMI_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="HDMI_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="HDMI_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="HDMI_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="HDMI_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="HDMI_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="HDMI_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="HDMI.bit"/>
+  <File Type="BG-BIN" Name="HDMI.bin"/>
+  <File Type="BITSTR-MSK" Name="HDMI.msk"/>
+  <File Type="BITSTR-RBT" Name="HDMI.rbt"/>
+  <File Type="BITSTR-NKY" Name="HDMI.nky"/>
+  <File Type="BITSTR-BMM" Name="HDMI_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="HDMI.mmi"/>
+  <File Type="PDI-FILE" Name="HDMI.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="HDMI_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="HDMI_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="HDMI.rcfi"/>
+  <File Type="CFI_FILE" Name="HDMI.cfi"/>
+  <File Type="RNPI_FILE" Name="HDMI.rnpi"/>
+  <File Type="RCDO-FILE" Name="HDMI.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="HDMI_markers.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="HDMI_markers.rcdo"/>
+  <File Type="BOOT_RNPI_FILE" Name="HDMI_boot.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="HDMI_boot_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="HDMI_pld.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="HDMI_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="HDMI_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="HDMI_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="HDMI_pld_unmask.rnpi"/>
+  <File Type="PL-RCDO-FILE" Name="HDMI_pld.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="HDMI_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="HDMI_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="HDMI_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="HDMI_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="HDMI_pld_unmask.rcdo"/>
+  <File Type="NPI_FILE" Name="HDMI.npi"/>
+  <File Type="RBD_FILE" Name="HDMI.rbd"/>
+  <File Type="MMI-FILE" Name="HDMI.mmi"/>
+  <File Type="BIF-FILE" Name="HDMI.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="HDMI_boot.bif"/>
+  <File Type="PL-BIF-FILE" Name="HDMI_pld.bif"/>
+  <File Type="LTX-FILE" Name="HDMI.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="HDMI_boot.ltx"/>
+  <File Type="PL-LTX-FILE" Name="HDMI_pld.ltx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="HDMI.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="HDMI.sysdef"/>
+  <File Type="BG-BGN" Name="HDMI.bgn"/>
+  <File Type="BG-DRC" Name="HDMI.drc"/>
+  <File Type="RDI-RDI" Name="HDMI.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="HDMI_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="HDMI_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../src/DCbalance.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/MinTransform.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/NumCnt.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/VAGsignal.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/syncGenarator.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/tmds.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/HDMI.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="HDMI"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../src/HDMI.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PPRDIR/../src/HDMI.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/HDMI.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="DCM_PLL"/>
+</GenRun>

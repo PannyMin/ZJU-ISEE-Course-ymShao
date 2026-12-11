@@ -1,0 +1,71 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Jul 14 12:14:19 2026
+| Host         : DESKTOP-O6CBHER running 64-bit major release  (build 9200)
+| Command      : report_methodology -file LightGame1_methodology_drc_routed.rpt -pb LightGame1_methodology_drc_routed.pb -rpx LightGame1_methodology_drc_routed.rpx
+| Design       : LightGame1
+| Device       : xc7a200tfbg484-1
+| Speed File   : -1
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 4
++---------+----------+--------------------------------------------+--------+
+| Rule    | Severity | Description                                | Checks |
++---------+----------+--------------------------------------------+--------+
+| LUTAR-1 | Warning  | LUT drives async reset alert               | 1      |
+| SYNTH-6 | Warning  | Timing of a RAM block might be sub-optimal | 3      |
++---------+----------+--------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell control_inst/u_lights_solver_optimal/light_old[24]_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) control_inst/u_lights_solver_optimal/solution_reg[20]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[21]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[22]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[23]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[24]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[2]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[3]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[4]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[5]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[6]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[7]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[8]/CLR,
+control_inst/u_lights_solver_optimal/solution_reg[9]/CLR,
+control_inst/u_lights_solver_optimal/state_reg/CLR,
+control_inst/u_lights_solver_optimal/valid_reg/CLR
+ (the first 15 of 88 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+SYNTH-6#1 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance dis_top_inst/dis0_inst/menu_inst/HzROM_Menu_inst/dout_reg, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#2 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance dis_top_inst/dis0_inst/title_inst/Title_inst/dout_reg, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#3 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance dis_top_inst/dis2_inst/top1_inst/u_hint_rom/dout_reg, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+

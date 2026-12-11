@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a200tfbg484-1" LaunchTime="1783928359">
+  <File Type="REPORTS-TCL" Name="mouse_top_reports.tcl"/>
+  <File Type="RDS-UTIL" Name="mouse_top_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="mouse_top_utilization_synth.pb"/>
+  <File Type="PA-TCL" Name="mouse_top.tcl"/>
+  <File Type="RDS-RDS" Name="mouse_top.vds"/>
+  <File Type="RDS-DCP" Name="mouse_top.dcp"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/src/TMDSencode.edf">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../src/TMDSencode.edf"/>
+        <Attr Name="ImportTime" Val="1501983980"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/TMDSencode.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../src/TMDSencode.v"/>
+        <Attr Name="ImportTime" Val="1501116004"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/arrow_rom.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../src/arrow_rom.v"/>
+        <Attr Name="ImportTime" Val="1264127536"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/display_ctrl.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../src/display_ctrl.v"/>
+        <Attr Name="ImportTime" Val="1503110799"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../lab23_mouse1/src/ps2_mouse_interface.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/syncGenarator.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../src/syncGenarator.v"/>
+        <Attr Name="ImportTime" Val="1503128214"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/timer300MS.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../src/timer300MS.v"/>
+        <Attr Name="ImportTime" Val="1503108592"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/mouse_top.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../src/mouse_top.v"/>
+        <Attr Name="ImportTime" Val="1508807540"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="mouse_top"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/src/MouseInterface.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../src/MouseInterface.xdc"/>
+        <Attr Name="ImportTime" Val="1503116735"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2017"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="DCM_PLL"/>
+</GenRun>

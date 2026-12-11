@@ -1,0 +1,7 @@
+verilog xil_defaultlib -i "C:/Xilinx/2025.2/Vivado/data/rsb/busdef" \
+"../../../../DynamicDisplay.gen/sources_1/ip/dog_Rom4/sim/dog_Rom4.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,58 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/lightlight/sim/game_process_control_test_win
+T_opt
+!s110 1783238550
+V]SNE@^0US03SeLfMoZo:a2
+04 11 4 work vga_sync_tb fast 0
+=1-b025aa5bad67-6a4a0f96-2cf-20d0
+o-quiet -auto_acc_if_foreign -work work +acc
+n@_opt
+OL;O;10.4;61
+vvga_sync
+!s110 1783238537
+!i10b 1
+!s100 em3f[2]aOnokbOI0_XKkh2
+Ih^N^MNF`7CJ0WX<M9PjCl0
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+Z1 dD:/lightlight/sim/vga_sync
+w1783237451
+8D:/lightlight/src/vga_sync/vga_sync.v
+FD:/lightlight/src/vga_sync/vga_sync.v
+L0 1
+Z2 OL;L;10.4;61
+r1
+!s85 0
+31
+!s108 1783238537.988000
+!s107 D:/lightlight/src/vga_sync/vga_sync.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/lightlight/src/vga_sync/vga_sync.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vvga_sync_tb
+!s110 1783238538
+!i10b 1
+!s100 R[13:1`]in@I5o6d^dNe@0
+I`c>^>4IVZkP7]COj@1]gR0
+R0
+R1
+w1783238533
+8D:\lightlight\src\vga_sync\vga_sync_tb.v
+FD:\lightlight\src\vga_sync\vga_sync_tb.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1783238538.027000
+!s107 D:\lightlight\src\vga_sync\vga_sync_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:\lightlight\src\vga_sync\vga_sync_tb.v|
+!i113 0
+R3

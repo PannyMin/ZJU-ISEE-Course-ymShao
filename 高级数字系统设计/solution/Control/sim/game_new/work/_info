@@ -1,0 +1,78 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/lightlight/sim/light_solver_optimal
+T_opt
+!s110 1783994687
+VlgB_J6WVHI?WR0eb5eFWn0
+04 23 4 work game_process_control_tb fast 0
+=1-b025aa5bad67-6a55993f-58-650
+o-quiet -auto_acc_if_foreign -work work +acc
+n@_opt
+OL;O;10.4;61
+vgame_process_control
+Z0 !s110 1783994682
+!i10b 1
+!s100 cL8>7AXKjZ05YHR[^IYHJ2
+IRGO=<g3ONGz]L?QZ0EUM23
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dD:/lightlight/sim/game_new
+w1783994609
+8D:\lightlight\src\game_optimal\game_new.v
+FD:\lightlight\src\game_optimal\game_new.v
+L0 1
+Z3 OL;L;10.4;61
+r1
+!s85 0
+31
+!s108 1783994682.912000
+!s107 D:\lightlight\src\game_optimal\game_new.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:\lightlight\src\game_optimal\game_new.v|
+!i113 0
+Z4 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vgame_process_control_tb
+R0
+!i10b 1
+!s100 nEMlba3dJnkEXgzdkG4l=2
+IcF;0gnj;V^J_j@YK7igbm0
+R1
+R2
+w1783994389
+8D:\lightlight\src\game_optimal\game_new_tb.v
+FD:\lightlight\src\game_optimal\game_new_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1783994682.951000
+!s107 D:\lightlight\src\game_optimal\game_new_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:\lightlight\src\game_optimal\game_new_tb.v|
+!i113 0
+R4
+vlights_solver_optimal
+R0
+!i10b 1
+!s100 6KhXXEFolNd9;Co2XOH]N0
+IOCX>9GR`f6CnEb[g1b^C?0
+R1
+R2
+w1783991513
+8D:/lightlight/src/game_optimal/light_solver_optimal.v
+FD:/lightlight/src/game_optimal/light_solver_optimal.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1783994682.987000
+!s107 D:/lightlight/src/game_optimal/light_solver_optimal.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/lightlight/src/game_optimal/light_solver_optimal.v|
+!i113 0
+R4

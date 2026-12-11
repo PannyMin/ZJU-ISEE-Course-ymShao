@@ -1,0 +1,58 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/modelsim/examples
+T_opt
+!s110 1783992515
+VQjZaDYVO9:_AC@zUVdQki2
+04 24 4 work tb_lights_solver_optimal fast 0
+=1-b025aa5bad67-6a5590c3-172-4fe4
+o-quiet -auto_acc_if_foreign -work work +acc
+n@_opt
+OL;O;10.4;61
+vlights_solver_optimal
+Z0 !s110 1783992507
+!i10b 1
+!s100 6KhXXEFolNd9;Co2XOH]N0
+ISADmnHlLaI[M[cAImFT`L2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dD:/lightlight/sim/light_solver_optimal
+w1783991513
+8D:/lightlight/src/light_solver_optimal/light_solver_optimal.v
+FD:/lightlight/src/light_solver_optimal/light_solver_optimal.v
+L0 1
+Z3 OL;L;10.4;61
+r1
+!s85 0
+31
+!s108 1783992507.295000
+!s107 D:/lightlight/src/light_solver_optimal/light_solver_optimal.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/lightlight/src/light_solver_optimal/light_solver_optimal.v|
+!i113 0
+Z4 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vtb_lights_solver_optimal
+R0
+!i10b 1
+!s100 SQhM4U6iZ?<F9Z;`c>SO<3
+IF6[D<V[iFNF3f5EMYJ:AO3
+R1
+R2
+w1783992501
+8D:\lightlight\src\light_solver_optimal\light_solve_optimal_tb.v
+FD:\lightlight\src\light_solver_optimal\light_solve_optimal_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1783992507.257000
+!s107 D:\lightlight\src\light_solver_optimal\light_solve_optimal_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:\lightlight\src\light_solver_optimal\light_solve_optimal_tb.v|
+!i113 0
+R4

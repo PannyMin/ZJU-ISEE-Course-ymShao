@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="18468" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="8676" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="5208" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="2076" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="2608" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="12780" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="11664" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="1856" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="12888" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="7820" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="17360" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="DZ" Host="DESKTOP-O6CBHER" Pid="1592" HostCore="12" HostMemory="016853479424">
+    </Process>
+</ProcessHandle>

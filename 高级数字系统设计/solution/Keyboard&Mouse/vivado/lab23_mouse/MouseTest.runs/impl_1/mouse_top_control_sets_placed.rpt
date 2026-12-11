@@ -1,0 +1,96 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Jul 13 15:41:05 2026
+| Host         : DESKTOP-4AQUVKF running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file mouse_top_control_sets_placed.rpt
+| Design       : mouse_top
+| Device       : xc7a200t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    18 |
+|    Minimum number of control sets                        |    18 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    71 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    18 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     2 |
+| >= 6 to < 8        |     2 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     4 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     1 |
+| >= 16              |     7 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              14 |            8 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              92 |           25 |
+| Yes          | No                    | No                     |              42 |           12 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             125 |           39 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-------------------------------+----------------------------------------+-------------------------------+------------------+----------------+--------------+
+|          Clock Signal         |              Enable Signal             |        Set/Reset Signal       | Slice Load Count | Bel Load Count | Bels / Slice |
++-------------------------------+----------------------------------------+-------------------------------+------------------+----------------+--------------+
+|  TMDS_inst/tmds_clk_IBUF_BUFG |                                        |                               |                2 |              3 |         1.50 |
+|  TMDS_inst/tmds_clk_IBUF_BUFG |                                        | TMDS_inst/clear               |                1 |              5 |         5.00 |
+|  DCM_INST/inst/clk_out1       | ps2_mouse/q[9]_i_1_n_0                 | reset_IBUF                    |                1 |              5 |         5.00 |
+|  DCM_INST/inst/clk_out1       | ps2_mouse/Q[0]                         | reset_IBUF                    |                3 |              6 |         2.00 |
+|  DCM_INST/inst/clk_out1       | ps2_mouse/sr_en                        | ps2_mouse/bit_cnt0            |                3 |              6 |         2.00 |
+|  DCM_INST/inst/clk_out1       |                                        | sync_inst/PosX_reg[9]_i_1_n_0 |                3 |             10 |         3.33 |
+|  DCM_INST/inst/clk_out1       | sync_inst/EndLine                      | sync_inst/PosY_reg[9]_i_1_n_0 |                4 |             10 |         2.50 |
+|  DCM_INST/inst/clk_out1       |                                        |                               |                6 |             11 |         1.83 |
+|  DCM_INST/inst/clk_out1       | ps2_mouse/FSM_onehot_state[10]_i_1_n_0 | reset_IBUF                    |                4 |             11 |         2.75 |
+|  DCM_INST/inst/clk_out1       | ps2_mouse/E[0]                         |                               |                4 |             12 |         3.00 |
+|  DCM_INST/inst/clk_out1       | ps2_mouse/sel                          | ps2_mouse/timer0              |                4 |             15 |         3.75 |
+|  DCM_INST/inst/clk_out1       | ps2_mouse/FSM_onehot_state[9]_i_1_n_0  | reset_IBUF                    |                6 |             20 |         3.33 |
+|  DCM_INST/inst/clk_out1       | sync_inst/ActiveArea                   | TMDS_inst/encode_blue/SR[0]   |                6 |             24 |         4.00 |
+|  DCM_INST/inst/clk_out1       |                                        | display_ctrl/right            |                7 |             25 |         3.57 |
+|  DCM_INST/inst/clk_out1       |                                        | display_ctrl/left             |                7 |             25 |         3.57 |
+|  DCM_INST/inst/clk_out1       |                                        | reset_IBUF                    |                7 |             27 |         3.86 |
+|  DCM_INST/inst/clk_out1       | ps2_mouse/sr_en                        | ps2_mouse/q[32]_i_1_n_0       |                8 |             28 |         3.50 |
+|  TMDS_inst/tmds_clk_IBUF_BUFG | TMDS_inst/clear                        |                               |                8 |             30 |         3.75 |
++-------------------------------+----------------------------------------+-------------------------------+------------------+----------------+--------------+
+
+

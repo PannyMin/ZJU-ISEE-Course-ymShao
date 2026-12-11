@@ -1,0 +1,259 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/sym/DigitalSystem/lab21_HDMI/sim/tmds
+T_opt
+!s110 1783490787
+VITo56g2Lo[04<nZCjg;Ka2
+04 11 4 work HDMI_TOP_tb fast 0
+=1-6c3c8c2a3b1e-6a4de8e3-2e5-a88
+o-quiet -auto_acc_if_foreign -work work -L unisims_ver -L simprims_ver +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+R0
+vDCM_PLL
+Z2 !s110 1783490804
+!i10b 1
+!s100 e7COaTA>LU3G=WzDBRh1B1
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I32gi6<ANkl_XhoXIIOm>52
+Z4 dD:/sym/DigitalSystem/lab21_HDMI/sim/HDMI
+Z5 w1744004744
+Z6 8D:/sym/DigitalSystem/lab21_HDMI/src/DCM_PLL_sim_netlist.v
+Z7 FD:/sym/DigitalSystem/lab21_HDMI/src/DCM_PLL_sim_netlist.v
+!i122 20
+L0 16 25
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z10 !s108 1783490804.000000
+!s107 D:/sym/DigitalSystem/lab21_HDMI/src/DCM_PLL_sim_netlist.v|
+Z11 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab21_HDMI/src/DCM_PLL_sim_netlist.v|
+!i113 0
+Z12 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+n@d@c@m_@p@l@l
+vDCM_PLL_DCM_PLL_clk_wiz
+R2
+!i10b 1
+!s100 @bHG34i`dXm]?c154]I;V2
+R3
+I<fncIPWlZ0a7e]=8lTRX:0
+R4
+R5
+R6
+R7
+!i122 20
+L0 43 106
+R8
+R9
+r1
+!s85 0
+31
+R10
+Z13 !s107 D:/sym/DigitalSystem/lab21_HDMI/src/DCM_PLL_sim_netlist.v|
+R11
+!i113 0
+R12
+R1
+n@d@c@m_@p@l@l_@d@c@m_@p@l@l_clk_wiz
+vglbl
+R2
+!i10b 1
+!s100 1;HCRcM6MYieTdCV1dUeh2
+R3
+IOCMSHHNm46f0=6o<R;9VZ3
+R4
+R5
+R6
+R7
+!i122 20
+L0 153 65
+R8
+R9
+r1
+!s85 0
+31
+R10
+R13
+R11
+!i113 0
+R12
+R1
+vHDMI
+!s110 1783490510
+!i10b 1
+!s100 ;jcg5@MW9oBE@^D:`c<R21
+R3
+Id1>`6ce_j;RaGzI=OZzAR2
+R4
+w1783490056
+Z14 8D:/sym/DigitalSystem/lab21_HDMI/src/new/HDMI.v
+Z15 FD:/sym/DigitalSystem/lab21_HDMI/src/new/HDMI.v
+!i122 0
+Z16 L0 1 103
+R8
+R9
+r1
+!s85 0
+31
+!s108 1783490510.000000
+Z17 !s107 D:/sym/DigitalSystem/lab21_HDMI/src/new/HDMI.v|
+Z18 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab21_HDMI/src/new/HDMI.v|
+!i113 0
+R12
+R1
+n@h@d@m@i
+vHDMI_TOP
+R2
+!i10b 1
+!s100 M197_j_?^0EJ]gR7mz::V0
+R3
+IhR1<CXPoPM@kVN_Q=ZQ7Z0
+R4
+w1783490747
+R14
+R15
+!i122 14
+R16
+R8
+R9
+r1
+!s85 0
+31
+R10
+R17
+R18
+!i113 0
+R12
+R1
+n@h@d@m@i_@t@o@p
+vHDMI_TOP_tb
+R2
+!i10b 1
+!s100 N0H4fbPBnK3XgU<Z;9OaS2
+R3
+Il]V:;]X]D^?2QTLc<UY<c0
+R4
+w1782721260
+8D:/sym/DigitalSystem/lab21_HDMI/src/new/HDMI_tb.v
+FD:/sym/DigitalSystem/lab21_HDMI/src/new/HDMI_tb.v
+!i122 15
+L0 2 79
+R8
+R9
+r1
+!s85 0
+31
+R10
+!s107 D:/sym/DigitalSystem/lab21_HDMI/src/new/HDMI_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab21_HDMI/src/new/HDMI_tb.v|
+!i113 0
+R12
+R1
+n@h@d@m@i_@t@o@p_tb
+vsyncGenarator
+R2
+!i10b 1
+!s100 2eW>5U]`<kJ_7l`:MXP2R2
+R3
+I>27=XMdVT@Zo9QnSgiM4P2
+R4
+w1783230430
+8D:/sym/DigitalSystem/lab21_HDMI/src/new/syncGenarator.v
+FD:/sym/DigitalSystem/lab21_HDMI/src/new/syncGenarator.v
+!i122 16
+L0 5 58
+R8
+R9
+r1
+!s85 0
+31
+R10
+!s107 D:/sym/DigitalSystem/lab21_HDMI/src/new/syncGenarator.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab21_HDMI/src/new/syncGenarator.v|
+!i113 0
+R12
+R1
+nsync@genarator
+vtmds
+R2
+!i10b 1
+!s100 2CMNC76lPnA[PLQWe1DkB3
+R3
+Ib1IVazW@IMzND=lQL12^z1
+R4
+w1783490288
+8D:/sym/DigitalSystem/lab21_HDMI/src/new/tmds.v
+FD:/sym/DigitalSystem/lab21_HDMI/src/new/tmds.v
+!i122 17
+L0 1 46
+R8
+R9
+r1
+!s85 0
+31
+R10
+!s107 D:/sym/DigitalSystem/lab21_HDMI/src/new/tmds.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab21_HDMI/src/new/tmds.v|
+!i113 0
+R12
+R1
+vTMDSEncode
+R2
+!i10b 1
+!s100 YPZG4G<fg6fL;:CdFfRd91
+R3
+Ik1eT<aARkZGaF3b;NN^0g0
+R4
+w1720072802
+8D:/sym/DigitalSystem/lab21_HDMI/src/new/TMDSEncode.v
+FD:/sym/DigitalSystem/lab21_HDMI/src/new/TMDSEncode.v
+!i122 18
+L0 1 101
+R8
+R9
+r1
+!s85 0
+31
+R10
+!s107 D:/sym/DigitalSystem/lab21_HDMI/src/new/TMDSEncode.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab21_HDMI/src/new/TMDSEncode.v|
+!i113 0
+R12
+R1
+n@t@m@d@s@encode
+vVGAsignal
+R2
+!i10b 1
+!s100 RG7N?;MmNbjb0[a:`S8Ul3
+R3
+IY3S>?z1EPn]C:kE7KVFBT2
+R4
+w1783318282
+8D:/sym/DigitalSystem/lab21_HDMI/src/new/VAGsignal.v
+FD:/sym/DigitalSystem/lab21_HDMI/src/new/VAGsignal.v
+!i122 19
+L0 1 19
+R8
+R9
+r1
+!s85 0
+31
+R10
+!s107 D:/sym/DigitalSystem/lab21_HDMI/src/new/VAGsignal.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab21_HDMI/src/new/VAGsignal.v|
+!i113 0
+R12
+R1
+n@v@g@asignal

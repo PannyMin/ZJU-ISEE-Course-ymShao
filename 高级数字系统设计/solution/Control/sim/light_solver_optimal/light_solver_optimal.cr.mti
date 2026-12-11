@@ -1,0 +1,15 @@
+D:/lightlight/src/light_solver_optimal/light_solver_optimal.v {1 {vlog -work work -vopt -stats=none D:/lightlight/src/light_solver_optimal/light_solver_optimal.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module lights_solver_optimal
+
+Top level modules:
+	lights_solver_optimal
+
+} {} {}} D:/lightlight/src/light_solver_optimal/light_solve_optimal_tb.v {1 {vlog -work work -vopt -stats=none {D:\lightlight\src\light_solver_optimal\light_solve_optimal_tb.v}
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module tb_lights_solver_optimal
+
+Top level modules:
+	tb_lights_solver_optimal
+
+} {} {}}

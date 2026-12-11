@@ -1,0 +1,428 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/sym/DigitalSystem/lab26_LightGame/sim/top
+T_opt
+!s110 1783584612
+V8N08oGj?caV8D[c0DVkEH3
+04 11 4 work HDMI_TOP_tb fast 0
+=1-6c3c8c2a3b1e-6a4f5763-392-1698
+o-quiet -auto_acc_if_foreign -work work -L simprims_ver -L unisims_ver +acc
+Z0 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+vbottom_layer
+Z1 !s110 1783584604
+!i10b 1
+!s100 TolK8_=^hGXgIZBJKIcZ00
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IdiE7dgi^j[=hb7jXYDT6X1
+Z3 dD:/sym/DigitalSystem/lab26_LightGame/sim/Display
+w1783582702
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/bottom_layer.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/bottom_layer.v
+!i122 102
+L0 1 55
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z6 !s108 1783584604.000000
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/bottom_layer.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/bottom_layer.v|
+!i113 0
+Z7 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R0
+vDCM_PLL
+R1
+!i10b 1
+!s100 e7COaTA>LU3G=WzDBRh1B1
+R2
+IQdMddAUi:5LbY`;ilLiAz3
+R3
+Z8 w1744004743
+Z9 8D:/sym/DigitalSystem/lab26_LightGame/src/Display/DCM_PLL_sim_netlist.v
+Z10 FD:/sym/DigitalSystem/lab26_LightGame/src/Display/DCM_PLL_sim_netlist.v
+!i122 103
+L0 16 25
+R4
+R5
+r1
+!s85 0
+31
+R6
+Z11 !s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/DCM_PLL_sim_netlist.v|
+Z12 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/DCM_PLL_sim_netlist.v|
+!i113 0
+R7
+R0
+n@d@c@m_@p@l@l
+vDCM_PLL_DCM_PLL_clk_wiz
+R1
+!i10b 1
+!s100 @bHG34i`dXm]?c154]I;V2
+R2
+I7_65@c`Ujilm_6BL;_7Pa3
+R3
+R8
+R9
+R10
+!i122 103
+L0 43 106
+R4
+R5
+r1
+!s85 0
+31
+R6
+R11
+R12
+!i113 0
+R7
+R0
+n@d@c@m_@p@l@l_@d@c@m_@p@l@l_clk_wiz
+vDisplay
+R1
+!i10b 1
+!s100 Q9[mZHhKUSGPeAnco=<C?1
+R2
+IE_6go=SN7VWXRX`3Hz6fj2
+R3
+w1783579826
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/Display.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/Display.v
+!i122 104
+L0 1 78
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/Display.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/Display.v|
+!i113 0
+R7
+R0
+n@display
+vfont_rom
+R1
+!i10b 1
+!s100 A3fCd=>>AVeFSG7U[V4R22
+R2
+IJhDAjbXf;PN=e<nIX<?KF3
+R3
+Z13 w1783581016
+Z14 8D:/sym/DigitalSystem/lab26_LightGame/src/Display/font_rom_sim_netlist.v
+Z15 FD:/sym/DigitalSystem/lab26_LightGame/src/Display/font_rom_sim_netlist.v
+!i122 105
+L0 18 64
+R4
+R5
+r1
+!s85 0
+31
+R6
+Z16 !s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/font_rom_sim_netlist.v|
+Z17 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/font_rom_sim_netlist.v|
+!i113 0
+R7
+R0
+v31Od8xK13Q+dERUP/ewLCkgkajF8dNm4p/WKw0dlQEU=
+R1
+!i10b 0
+!s100 V`VRlOl^I;?ebNXJOzfb[1
+R2
+IMWkcmTn6WP6kHlPB0z5Xk0
+!i119 1
+!i8a 1248339824
+R3
+Z18 w1783584604
+R14
+R15
+!i122 105
+Z19 L0 168 1
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R17
+!i113 0
+R7
+R0
+nceef397
+vOFh196v0yKz3TPazz1wAkXZhsmFh/cv0Bc3hQx1U4mmkfFrwXI0VDuN79JYnHqk6
+R1
+!i10b 0
+!s100 Vkg^8O=n32F<eIQ93N`7X3
+R2
+IT:YFTTjQ[@ATD<ghN<V7>2
+!i119 1
+!i8a 1968164240
+R3
+R18
+R14
+R15
+!i122 105
+R19
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R17
+!i113 0
+R7
+R0
+n1841638
+vGXgjbjiQP+eLg+/WaWdXGA==
+R1
+!i10b 0
+!s100 @R7_S;99D_M6[6TWM5dG[0
+R2
+IS=ilEYLe?M]8;KFzM?Ck^1
+!i119 1
+!i8a 296438416
+R3
+R18
+R14
+R15
+!i122 105
+R19
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R17
+!i113 0
+R7
+R0
+nf95333d
+vglbl
+R1
+!i10b 1
+!s100 3dQFT_CLR2cI^UP6P<_l]2
+R2
+I^d37FAilj>ZAm[iV<K^7n1
+R3
+R13
+R14
+R15
+!i122 105
+L0 441 78
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R17
+!i113 0
+R7
+R0
+vHDMI_TOP
+Z20 !s110 1783584605
+!i10b 1
+!s100 YA99BRgDe`OK1UZE[h3OF0
+R2
+I[5DVBAh3P4`NW2K7h`O7X1
+R3
+w1783584580
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/HDMI_TOP.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/HDMI_TOP.v
+!i122 107
+L0 1 109
+R4
+R5
+r1
+!s85 0
+31
+Z21 !s108 1783584605.000000
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/HDMI_TOP.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/HDMI_TOP.v|
+!i113 0
+R7
+R0
+n@h@d@m@i_@t@o@p
+vHDMI_TOP_tb
+R1
+!i10b 1
+!s100 N0H4fbPBnK3XgU<Z;9OaS2
+R2
+I:AaN5G[OCo_EcC9<3_mUY0
+R3
+w1782721260
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/HDMI_tb.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/HDMI_tb.v
+!i122 106
+L0 2 79
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/HDMI_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/HDMI_tb.v|
+!i113 0
+R7
+R0
+n@h@d@m@i_@t@o@p_tb
+vLayer_Select
+R20
+!i10b 1
+!s100 DM`NhN`I=YF`Me@U9oP0c3
+R2
+Iid3^C8IlbY^e6LL9cTDY13
+R3
+w1783412077
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/Layer_Select.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/Layer_Select.v
+!i122 108
+Z22 L0 1 46
+R4
+R5
+r1
+!s85 0
+31
+R21
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/Layer_Select.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/Layer_Select.v|
+!i113 0
+R7
+R0
+n@layer_@select
+vmid_layer
+R20
+!i10b 1
+!s100 _f1FmjEXKZboXHN;i:8be0
+R2
+IL:[8Fd^114CZmGnIR4C063
+R3
+w1783582767
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/mid_layer.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/mid_layer.v
+!i122 109
+L0 1 76
+R4
+R5
+r1
+!s85 0
+31
+R21
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/mid_layer.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/mid_layer.v|
+!i113 0
+R7
+R0
+vsyncGenarator
+R20
+!i10b 1
+!s100 2eW>5U]`<kJ_7l`:MXP2R2
+R2
+I0C4ERWeV@O:@og_]HVR2E2
+R3
+w1783230429
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/syncGenarator.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/syncGenarator.v
+!i122 110
+L0 5 58
+R4
+R5
+r1
+!s85 0
+31
+R21
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/syncGenarator.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/syncGenarator.v|
+!i113 0
+R7
+R0
+nsync@genarator
+vtmds
+R20
+!i10b 1
+!s100 2CMNC76lPnA[PLQWe1DkB3
+R2
+IE<AIij7:AV?RoFNNFf77F0
+R3
+w1783490287
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/tmds.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/tmds.v
+!i122 111
+R22
+R4
+R5
+r1
+!s85 0
+31
+R21
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/tmds.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/tmds.v|
+!i113 0
+R7
+R0
+vTMDSEncode
+R20
+!i10b 1
+!s100 YPZG4G<fg6fL;:CdFfRd91
+R2
+IKDLZoK<^7L]W?VP[b?=>11
+R3
+w1720072802
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/TMDSEncode.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/TMDSEncode.v
+!i122 112
+L0 1 101
+R4
+R5
+r1
+!s85 0
+31
+R21
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/TMDSEncode.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/TMDSEncode.v|
+!i113 0
+R7
+R0
+n@t@m@d@s@encode
+vtop_layer
+R20
+!i10b 1
+!s100 nH3:C7aoo_K5al>_fQYc:1
+R2
+I:Cc0]N1IF`>mg:JeSU:W`2
+R3
+w1783584358
+8D:/sym/DigitalSystem/lab26_LightGame/src/Display/top_layer.v
+FD:/sym/DigitalSystem/lab26_LightGame/src/Display/top_layer.v
+!i122 113
+L0 1 126
+R4
+R5
+r1
+!s85 0
+31
+R21
+!s107 D:/sym/DigitalSystem/lab26_LightGame/src/Display/top_layer.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sym/DigitalSystem/lab26_LightGame/src/Display/top_layer.v|
+!i113 0
+R7
+R0

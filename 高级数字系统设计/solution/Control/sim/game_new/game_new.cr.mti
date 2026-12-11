@@ -1,0 +1,22 @@
+D:/lightlight/src/game_optimal/game_new.v {1 {vlog -work work -vopt -stats=none {D:\lightlight\src\game_optimal\game_new.v}
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module game_process_control
+
+Top level modules:
+	game_process_control
+
+} {} {}} D:/lightlight/src/game_optimal/light_solver_optimal.v {1 {vlog -work work -vopt -stats=none D:/lightlight/src/game_optimal/light_solver_optimal.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module lights_solver_optimal
+
+Top level modules:
+	lights_solver_optimal
+
+} {} {}} D:/lightlight/src/game_optimal/game_new_tb.v {1 {vlog -work work -vopt -stats=none {D:\lightlight\src\game_optimal\game_new_tb.v}
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module game_process_control_tb
+
+Top level modules:
+	game_process_control_tb
+
+} {} {}}

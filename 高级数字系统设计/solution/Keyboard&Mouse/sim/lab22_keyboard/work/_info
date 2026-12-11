@@ -1,0 +1,159 @@
+m255
+K4
+z2
+!s11e vcom 2020.4 2020.10, Oct 13 2020
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/modeltech64_2020.4/examples
+T_opt
+!s110 1783993208
+VehK0m;fVRgRP0?U`;f`0Q1
+04 15 4 work ps2_keyboard_tb fast 0
+=1-6c3c8c2a3bce-6a559374-397-538
+o-quiet -auto_acc_if_foreign -work work +acc
+Z0 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+vascii_rom
+Z1 !s110 1783993185
+!i10b 1
+!s100 R5c`HfUSn1FKiQ]2R06:K3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I`^MWYc1;jIebb^JKlYL7G2
+Z3 dD:/digital_system/lab22/sim
+w1782721260
+8D:/digital_system/lab22/src/ascii_rom.v
+FD:/digital_system/lab22/src/ascii_rom.v
+!i122 18
+L0 1 109
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z6 !s108 1783993185.000000
+!s107 D:/digital_system/lab22/src/ascii_rom.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/digital_system/lab22/src/ascii_rom.v|
+!i113 0
+Z7 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R0
+vdata_process
+R1
+!i10b 1
+!s100 Xa6gdVeRhH9nfK10DLJzI2
+R2
+I`9:JAfaLKg<K]8dMlRDlV1
+R3
+w1783231288
+8D:/digital_system/lab22/src/data_process.v
+FD:/digital_system/lab22/src/data_process.v
+!i122 19
+L0 7 99
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/digital_system/lab22/src/data_process.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/digital_system/lab22/src/data_process.v|
+!i113 0
+R7
+R0
+vdcm
+Z8 !s110 1783993186
+!i10b 1
+!s100 KY>_A7Ib3;OP;E3:>70z^2
+R2
+IiAgj>QXd7[ob7Bj^:D^T]1
+R3
+w1783231270
+8D:/digital_system/lab22/src/dcm.v
+FD:/digital_system/lab22/src/dcm.v
+!i122 20
+L0 10 12
+R4
+R5
+r1
+!s85 0
+31
+Z9 !s108 1783993186.000000
+!s107 D:/digital_system/lab22/src/dcm.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/digital_system/lab22/src/dcm.v|
+!i113 0
+R7
+R0
+vkeyboard_top
+R8
+!i10b 1
+!s100 7H[H?binmlV4g1g>4]DR[0
+R2
+I9_G<O[jf4Zd1;2gZF2_5j1
+R3
+w1783231378
+8D:/digital_system/lab22/src/keyboard_top.v
+FD:/digital_system/lab22/src/keyboard_top.v
+!i122 21
+L0 6 62
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 D:/digital_system/lab22/src/keyboard_top.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/digital_system/lab22/src/keyboard_top.v|
+!i113 0
+R7
+R0
+vps2_interface
+R8
+!i10b 1
+!s100 LfH<biY=L]_=R0>a=_S>b2
+R2
+I0EaZh6J?aK91gf?k5UMCj1
+R3
+w1783993146
+8D:/digital_system/lab22/src/ps2_interface.v
+FD:/digital_system/lab22/src/ps2_interface.v
+!i122 23
+L0 7 124
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 D:/digital_system/lab22/src/ps2_interface.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/digital_system/lab22/src/ps2_interface.v|
+!i113 0
+R7
+R0
+vps2_keyboard_tb
+R8
+!i10b 1
+!s100 n^:]H^:haI6UJnTOCbJSB0
+R2
+Ilh3c1FiD0zYC6HNAjNCL[1
+R3
+w1783231280
+8D:/digital_system/lab22/src/KeyBoardInerface_tb.v
+FD:/digital_system/lab22/src/KeyBoardInerface_tb.v
+!i122 22
+L0 2 76
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 D:/digital_system/lab22/src/KeyBoardInerface_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/digital_system/lab22/src/KeyBoardInerface_tb.v|
+!i113 0
+R7
+R0
