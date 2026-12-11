@@ -1,0 +1,14 @@
+﻿cl : 命令行  warning D9035: “Gm”选项已否决，并将在将来的版本中移除
+  StdAfx.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+cl : 命令行  warning D9035: “Gm”选项已否决，并将在将来的版本中移除
+  ImagePrepare.cpp
+F:\浙大\大四上\数字信号处理综合实验\VFWCapture vs2022_includeDll\VFWCapture vs2022_includeDll\PlugIns\ImagePrepare\ImagePrepare.cpp(105,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (编译源文件“/ImagePrepare.cpp”)
+  
+E:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1402,5): warning MSB8012: TargetPath(F:\浙大\大四上\数字信号处理综合实验\VFWCapture vs2022_includeDll\VFWCapture vs2022_includeDll\PlugIns\ImagePrepare\Debug\ImagePrepare.dll) 与 Linker 的 OutputFile 属性值(F:\浙大\大四上\数字信号处理综合实验\VFWCapture vs2022_includeDll\VFWCapture vs2022_includeDll\Debug\Plugin\PA_ImagePrepare.dll)不匹配。这可能导致项目生成不正确。若要更正此问题，请确保 $(OutDir)、$(TargetName) 和 $(TargetExt) 属性值与 %(Link.OutputFile) 中指定的值匹配。
+E:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1404,5): warning MSB8012: TargetName(ImagePrepare) 与 Linker 的 OutputFile 属性值(PA_ImagePrepare)不匹配。这可能导致项目生成不正确。若要更正此问题，请确保 $(OutDir)、$(TargetName) 和 $(TargetExt) 属性值与 %(Link.OutputFile) 中指定的值匹配。
+.\ImagePrepare.def(4): warning LNK4017: DESCRIPTION 语句不支持目标平台；已忽略
+    正在创建库 .\Debug\PA_ImagePrepare.lib 和对象 .\Debug\PA_ImagePrepare.exp
+PA_ImagePrepare.exp : warning LNK4070: .EXP 中的 /OUT:ImagePrepare.dll 指令与输出文件名“..\..\Debug\Plugin\PA_ImagePrepare.dll”不同；忽略指令
+  ImagePrepare.vcxproj -> F:\浙大\大四上\数字信号处理综合实验\VFWCapture vs2022_includeDll\VFWCapture vs2022_includeDll\PlugIns\ImagePrepare\Debug\ImagePrepare.dll
