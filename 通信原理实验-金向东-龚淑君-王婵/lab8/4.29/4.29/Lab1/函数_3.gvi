@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SourceFile Checksum="0E8513A7264E6DD51931A4DE25902CF9" Timestamp="1DCD7ACA68A9A14" xmlns="http://www.ni.com/PlatformFramework">
+	<SourceModelFeatureSet>
+		<ParsableNamespace AssemblyFileVersion="5.3.3.49750" FeatureSetName="LabVIEW控件" Name="http://www.ni.com/Controls.LabVIEW.Design" OldestCompatibleVersion="5.2.0.49153" Version="5.2.0.49153" />
+		<ParsableNamespace AssemblyFileVersion="5.3.3.49750" FeatureSetName="LabVIEW Virtual Instrument" Name="http://www.ni.com/LabVIEW.VI" OldestCompatibleVersion="5.2.0.9" Version="5.2.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="5.3.3.49750" FeatureSetName="通用语言组件" Name="http://www.ni.com/MocCommon" OldestCompatibleVersion="5.2.0.0" Version="5.2.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="5.3.3.49750" FeatureSetName="编辑器" Name="http://www.ni.com/PanelCommon" OldestCompatibleVersion="5.2.0.1" Version="5.2.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="5.3.3.49750" FeatureSetName="编辑器" Name="http://www.ni.com/PlatformFramework" OldestCompatibleVersion="5.2.0.49153" Version="5.2.0.49153" />
+		<ApplicationVersionInfo Build="5.3.3.49750" Name="LabVIEW NXG" Version="2.1.0" />
+	</SourceModelFeatureSet>
+	<VirtualInstrument Id="1" xmlns="http://www.ni.com/LabVIEW.VI">
+		<Icon Id="2" ListViewIconCrop="0 0 40 40" xmlns="http://www.ni.com/PlatformFramework">
+			<IconPanel Height="[float]40" Id="3" Left="[float]0" MinHeight="[float]0" MinWidth="[float]0" PanelSizeMode="Resize" Top="[float]0" Width="[float]40">
+				<IconTemplate ClipMargin="[SMThickness]3,3,3,3" Height="[float]40" Id="4" Left="[float]0" TemplateName="[string]Gray" Top="[float]0" Width="[float]40">
+					<Rectangle Fill="[SMSolidColorBrush]#ff727272" Id="5" IsHitTestVisible="[bool]False" Left="[float]0" MinHeight="[float]1" MinWidth="[float]1" RadiusX="[float]4" RadiusY="[float]4" Top="[float]0" />
+					<Rectangle Fill="[SMSolidColorBrush]#ffe5e5e5" Id="6" IsHitTestVisible="[bool]False" Left="[float]0" Margin="[SMThickness]1,1,1,1" MinHeight="[float]1" MinWidth="[float]1" RadiusX="[float]2.5" RadiusY="[float]2.5" Stroke="[SMSolidColorBrush]#fff2f2f2" Top="[float]0" />
+					<FileNameText Attached="[bool]True" Height="[float]36" Id="7" Left="[float]0" Margin="[SMThickness]2,2,2,2" SizeMode="[TextModelSizeMode]AutoFont" Text="[string]函数_3" TextAlignment="[TextAlignment]Center" TextWrapping="[TextWrapping]Wrap" Top="[float]0" VerticalScrollBarVisibility="[ScrollBarVisibility]Hidden" Width="[float]36">
+						<FontSetting FontFamily="Verdana" FontSize="10.5" Id="8" />
+					</FileNameText>
+				</IconTemplate>
+			</IconPanel>
+		</Icon>
+		<ConnectorPane Height="40" Id="9" ListViewHeight="40" ListViewWidth="150" Width="40" xmlns="http://www.ni.com/PlatformFramework">
+			<ConnectorPaneTerminal />
+			<ConnectorPaneTerminal Hotspot="0 15" />
+			<ConnectorPaneTerminal Hotspot="0 25" />
+			<ConnectorPaneTerminal Hotspot="0 35" />
+			<ConnectorPaneTerminal Hotspot="15 0" />
+			<ConnectorPaneTerminal Hotspot="25 0" />
+			<ConnectorPaneTerminal Hotspot="40 5" />
+			<ConnectorPaneTerminal Hotspot="40 15" />
+			<ConnectorPaneTerminal Hotspot="40 25" />
+			<ConnectorPaneTerminal Hotspot="40 35" />
+			<ConnectorPaneTerminal Hotspot="15 40" />
+			<ConnectorPaneTerminal Hotspot="25 40" />
+		</ConnectorPane>
+		<DiagramUnplacedItems Id="10" xmlns="http://www.ni.com/MocCommon" />
+		<FrontPanelUnplacedItems Id="11" Left="[float]0" MinHeight="[float]0" MinWidth="[float]0" PanelSizeMode="Fixed" Top="[float]0" />
+		<BlockDiagram Id="12">
+			<ForLoop Bounds="163 203 511 376" DiagramId="33" Id="32">
+				<LoopIteration Bounds="15 135 15 15" Id="35" />
+				<DataAccessor Bounds="200 25 40 15" DataItem="27" Id="28" Label="31" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Double" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="28" Bounds="245 25 84 15" Id="31" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>Maximum value</p.Text>
+				</NodeLabel>
+				<Select Bounds="110 60 40 40" Id="40" />
+				<Literal Bounds="5 155 40 16" DataType="Int32" Id="51" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>1</p.Data>
+					<NumericBehavior Interpretation="Numeric" ValueFormatter="LV:0" />
+				</Literal>
+				<IsLess Bounds="60 135 30 30" Id="52" />
+				<Select Bounds="110 130 40 40" Id="55" />
+				<Wire Id="56" Joints="N(52:x &lt; y?)|(90,150) N(55:s)|(110,150)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="63" Joints="N(40:s? t:f)|(150,80) h(25) v(95) h(-70) v(-10) N(55:f)|(110,165)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="65" Joints="N(55:s? t:f)|(150,150) h(45) v(-40) B(2) N(45:33)|(499,110) B(2) v(-80) N(28:Value)|(203,30)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="69" Joints="N(37:i0)|(6,70) h(19) B(1) N(71:x)|(45,70) B(1) v(-30) h(65) v(25) B(5) N(40:t)|(110,65) B(5) v(70) N(55:t)|(110,135)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="70" Joints="N(47:i0)|(6,110) h(24) B(1) h(75) v(-15) N(40:f)|(110,95) B(1) v(-25) N(71:y)|(45,85)" xmlns="http://www.ni.com/PlatformFramework" />
+				<IsGreaterOrEqual Bounds="45 65 30 30" Id="71" />
+				<Wire Id="72" Joints="N(71:x &gt;= y?)|(75,80) h(25) B(1) N(40:s)|(110,80) B(1) v(170) N(86:s)|(220,250)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="76" Joints="N(51:Out)|(45,160) h(5) v(-5) N(52:y)|(60,155)" xmlns="http://www.ni.com/PlatformFramework" />
+				<DataAccessor Bounds="310 205 40 15" DataItem="79" Id="80" Label="81" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Int32" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="80" Bounds="355 205 85 15" Id="81" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>Maximum index</p.Text>
+				</NodeLabel>
+				<Wire Id="83" Joints="N(35:Output)|(30,140) h(25) B(1) N(52:x)|(60,140) B(1) v(95) N(86:t)|(220,235)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Select Bounds="220 230 40 40" Id="86" />
+				<Wire Id="88" Joints="N(86:s? t:f)|(260,250) h(35) B(1) N(90:33)|(499,250) B(1) v(-40) N(80:Value)|(313,210)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="94" Joints="N(92:i0)|(6,250) h(5) v(15) N(86:f)|(220,265)" xmlns="http://www.ni.com/PlatformFramework" />
+				<LoopCount Bounds="1 1 15 15" Docking="Left" Id="34" Terminals="32, 33" />
+				<LoopTunnel AutoIndex="True" Bounds="-5 67 13 10" Docking="Left" Id="37" Terminals="o0=36, i0=69" TunnelMode="0" />
+				<RightShiftRegister Bounds="501 107 13 10" Docking="Right" Id="45" Terminals="32, 33=65" />
+				<LeftShiftRegister Bounds="-5 107 13 10" Docking="Left" Id="47" RightRegister="45" Terminals="o0, i0=70" />
+				<RightShiftRegister Bounds="501 247 13 10" Docking="Right" Id="90" Terminals="32, 33=88" />
+				<LeftShiftRegister Bounds="-5 247 13 10" Docking="Left" Id="92" RightRegister="90" Terminals="o0, i0=94" />
+			</ForLoop>
+			<DataAccessor Bounds="100 270 40 15" DataItem="24" Id="25" Label="26" xmlns="http://www.ni.com/MocCommon">
+				<Terminal DataType="Double[]" Direction="Output" Hotspot="40 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+			</DataAccessor>
+			<NodeLabel AttachedTo="25" Bounds="66 270 29 15" Id="26" xmlns="http://www.ni.com/PlatformFramework">
+				<p.Text>Array</p.Text>
+			</NodeLabel>
+			<Wire Id="36" Joints="N(25:Value)|(140,275) N(37:o0)|(158,275)" xmlns="http://www.ni.com/PlatformFramework" />
+		</BlockDiagram>
+		<NativeFrontPanel Height="[float]1600" Id="13" Left="[float]0" MinHeight="[float]0" MinWidth="[float]0" PanelSizeMode="Fixed" Top="[float]0" Width="[float]2000">
+			<PanelExecutionWindow Id="14" />
+			<ArrayViewer ArrayElement="[UIModel]21" BaseName="[string]数值数组输入" Columns="[int]1" Dimensions="[int]1" Enabled="[bool]True" Height="[float]148" Id="20" IndexVisibility="[Visibility]Collapsed" Label="[UIModel]23" Left="[float]212" Orientation="[SMOrientation]Vertical" Rows="[int]5" TabIndex="[int]0" Top="[float]196" Value="{DataItemBinding Id=24}" VerticalScrollBarVisibility="[ScrollBarVisibility]Visible" Width="[float]104" xmlns="http://www.ni.com/PanelCommon">
+				<p.DefaultElementValue>0x0</p.DefaultElementValue>
+				<NumericText Height="[float]24" Id="21" Label="[UIModel]22" MinHeight="[float]24" ValueFormatter="[string]LV:G6" ValueType="[Type]Double" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design">
+					<Label Id="22" IsVisualChild="[bool]False" LabelOwner="[UIModel]21" Left="[float]6" Text="[string]数值" Top="[float]14" xmlns="http://www.ni.com/PanelCommon" />
+				</NumericText>
+			</ArrayViewer>
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="23" LabelOwner="[UIModel]20" Left="[float]212" Text="[string]Array" Top="[float]176" Width="[float]31" xmlns="http://www.ni.com/PanelCommon" />
+			<NumericText BaseName="[string]Numeric" Enabled="[bool]True" Height="[float]24" Id="29" InteractionMode="[NumericTextBoxInteractionModes]ReadOnly" Interval="[double]1" IsReadOnly="[bool]True" Label="[UIModel]30" Left="[float]212" Maximum="[double]Infinity" MinHeight="[float]24" Minimum="[double]-Infinity" TabIndex="[int]1" Top="[float]420" Value="{DataItemBinding Id=27}" ValueFormatter="[string]LV:G6" ValueType="[Type]Double" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="30" LabelOwner="[UIModel]29" Left="[float]212" Text="[string]Maximum value" Top="[float]400" Width="[float]92" xmlns="http://www.ni.com/PanelCommon" />
+			<NumericText BaseName="[string]Numeric" Enabled="[bool]True" Height="[float]24" Id="77" InteractionMode="[NumericTextBoxInteractionModes]ReadOnly" Interval="[int]1" IsReadOnly="[bool]True" Label="[UIModel]78" Left="[float]212" Maximum="[int]2147483647" MinHeight="[float]24" Minimum="[int]-2147483648" RadixBase="[RadixBase]0" RadixVisibility="[SMVisibility]Collapsed" TabIndex="[int]2" Top="[float]484" Value="{DataItemBinding Id=79}" ValueFormatter="[string]LV:0" ValueType="[Type]Int32" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="78" LabelOwner="[UIModel]77" Left="[float]212" Text="[string]Maximum index" Top="[float]464" Width="[float]93" xmlns="http://www.ni.com/PanelCommon" />
+		</NativeFrontPanel>
+		<DataItem AdaptToDiagramType="True" DataType="Double[]" Id="24" Name="Array" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>null</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Double" Id="27" Name="Maximum value" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0x0</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Int32" Id="79" Name="Maximum index" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0</p.DefaultValue>
+		</DataItem>
+	</VirtualInstrument>
+</SourceFile>
