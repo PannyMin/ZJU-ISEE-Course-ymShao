@@ -1,0 +1,151 @@
+
+**** 11/27/24 19:57:30 ****** PSpice 16.5.0 (April 2011) ****** ID# 0 ********
+
+ ** Profile: "Amplifier-Av-tran"  [ D:\浙大\大二上\电设\LearningResources\BasicElectronics\06 BJT\Designfiles\bjt-PSpiceFiles\Amplifi
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Av-tran.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../bjt-pspicefiles/bjt.lib" 
+* From [PSPICE NETLIST] section of D:\Cadence\SPB_16.5\tools\PSpice\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 3ms 0 0.01ms 
+.PROBE V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\Amplifier.net" 
+
+
+
+**** INCLUDING Amplifier.net ****
+* source BJT
+R_Rb2         0 N07515  27k TC=0,0 
+V_Vi         N08784 0  AC 1
++SIN 0 10mV 1k 0 0 0
+C_C2         N08784 N07515  10u  TC=0,0 
+R_RB1         N07515 N09554  56k TC=0,0 
+R_Re1         N14740 N15343  68 TC=0,0 
+R_Rc         N13499 N09554  3k TC=0,0 
+V_Vcc         N09554 0 10V
+C_C3         N13499 VO  10u  TC=0,0 
+R_RL         0 VO  5.1k TC=0,0 
+R_Re2         0 N14740  2.7k TC=0,0 
+C_Ce         0 N14740  47u  TC=0,0 
+Q_Q3         N13499 N07515 N15343 Q2sc1815
+
+**** RESUMING Av-tran.cir ****
+.END
+
+**** 11/27/24 19:57:30 ****** PSpice 16.5.0 (April 2011) ****** ID# 0 ********
+
+ ** Profile: "Amplifier-Av-tran"  [ D:\浙大\大二上\电设\LearningResources\BasicElectronics\06 BJT\Designfiles\bjt-PSpiceFiles\Amplifi
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               Q2sc1815        
+               NPN             
+       LEVEL    1            
+          IS  639.500000E-18 
+          BF  160            
+          NF    1            
+         VAF  172.5          
+         IKF     .8587       
+         ISE  750.100000E-18 
+          NE    1.47         
+          BR    6.575        
+          NR    1            
+         VAR  100            
+         IKR     .4534       
+         ISC    4.653000E-15 
+          NC    1.185        
+          NK     .5413       
+         ISS    0            
+          RE    0            
+          RC     .7972       
+         CJE    5.000000E-12 
+         VJE     .75         
+         MJE     .3333       
+         CJC    4.858000E-12 
+         VJC     .75         
+         MJC     .3333       
+        XCJC    1            
+         CJS    0            
+         VJS     .75         
+          TF  314.300000E-12 
+         VTF   10            
+         ITF   13.01         
+          TR   10.000000E-09 
+         XTB    1.5          
+          KF    0            
+          AF    1            
+          CN    2.42         
+           D     .87         
+
+
+**** 11/27/24 19:57:30 ****** PSpice 16.5.0 (April 2011) ****** ID# 0 ********
+
+ ** Profile: "Amplifier-Av-tran"  [ D:\浙大\大二上\电设\LearningResources\BasicElectronics\06 BJT\Designfiles\bjt-PSpiceFiles\Amplifi
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(   VO)    0.0000  (N07515)    3.1528 (N08784)    0.0000 (N09554)   10.0000     
+
+(N13499)    7.3822 (N14740)    2.3708 (N15343)    2.4305 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_Vi         0.000E+00
+    V_Vcc       -9.949E-04
+
+    TOTAL POWER DISSIPATION   9.95E-03  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 11/27/24 19:57:30 ****** PSpice 16.5.0 (April 2011) ****** ID# 0 ********
+
+ ** Profile: "Amplifier-Av-tran"  [ D:\浙大\大二上\电设\LearningResources\BasicElectronics\06 BJT\Designfiles\bjt-PSpiceFiles\Amplifi
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        0.00
+

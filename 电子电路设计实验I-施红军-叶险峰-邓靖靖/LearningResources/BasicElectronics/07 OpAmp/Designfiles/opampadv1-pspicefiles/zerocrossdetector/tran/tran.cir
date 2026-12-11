@@ -1,0 +1,19 @@
+** Profile: "zerocrossdetector-Tran"  [ D:\浙大\大二上\电设\LearningResources\BasicElectronics\07 OpAmp\Designfiles\opampadv1-pspicefiles\zerocrossdetector\tran.sim ] 
+
+** Creating circuit file "tran.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../opamp.lib" 
+* From [PSPICE NETLIST] section of D:\Cadence\SPB_16.5\tools\PSpice\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 0.1ms 0 100n 
+.PROBE V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\zerocrossdetector.net" 
+
+
+.END

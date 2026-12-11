@@ -1,0 +1,19 @@
+** Profile: "Amplifier-Av-tran"  [ D:\浙大\大二上\电设\LearningResources\BasicElectronics\06 BJT\Designfiles\bjt-PSpiceFiles\Amplifier\Av-tran.sim ] 
+
+** Creating circuit file "Av-tran.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../bjt-pspicefiles/bjt.lib" 
+* From [PSPICE NETLIST] section of D:\Cadence\SPB_16.5\tools\PSpice\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 3ms 0 0.01ms 
+.PROBE V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\Amplifier.net" 
+
+
+.END
