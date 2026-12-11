@@ -1,0 +1,86 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/DigitalSystem/lab11_botton_process_unit/sim/button_process_unit
+vcounter_bcd
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 NlXfoI:UlBb75fnfb@Na`0
+I9DM]T<Ghk<OOY[^Hjl>`^1
+Z1 dF:/DigitalSystem/lab12_stopwatch/sim/timing
+w1746258537
+8F:/DigitalSystem/lab12_stopwatch/src/counter_bcd.v
+FF:/DigitalSystem/lab12_stopwatch/src/counter_bcd.v
+L0 1
+Z2 OL;L;10.4;61
+!s108 1746259120.014000
+!s107 F:/DigitalSystem/lab12_stopwatch/src/counter_bcd.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab12_stopwatch/src/counter_bcd.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vcounter_n
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 Y60TbLR1]YoWd>KAM_j671
+I_C4Ec:ZB<9fzUI[4:l?;50
+R1
+w1744032455
+8F:/DigitalSystem/lab12_stopwatch/src/counter_n.v
+FF:/DigitalSystem/lab12_stopwatch/src/counter_n.v
+L0 1
+R2
+!s108 1746259120.095000
+!s107 F:/DigitalSystem/lab12_stopwatch/src/counter_n.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab12_stopwatch/src/counter_n.v|
+!i113 0
+R3
+vtiming
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 G:Zm=^R`>abBO6>2:Haic2
+IGGC2hVIHTaSVAab@YAazd1
+R1
+w1746259150
+8F:/DigitalSystem/lab12_stopwatch/src/timing.v
+FF:/DigitalSystem/lab12_stopwatch/src/timing.v
+L0 1
+R2
+!s108 1746259156.144000
+!s107 F:/DigitalSystem/lab12_stopwatch/src/timing.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab12_stopwatch/src/timing.v|
+!i113 0
+R3
+vtiming_tb
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 57P4E=laGoLYXgCk0NoRk3
+I3IDEj[@ZPi^AF?_[7lR3C0
+R1
+w1708389392
+8F:/DigitalSystem/lab12_stopwatch/src/timing_tb.v
+FF:/DigitalSystem/lab12_stopwatch/src/timing_tb.v
+L0 8
+R2
+!s108 1746259120.166000
+!s107 F:/DigitalSystem/lab12_stopwatch/src/timing_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab12_stopwatch/src/timing_tb.v|
+!i113 0
+R3

@@ -1,0 +1,15 @@
+F:/DigitalSystem/lab12_stopwatch/src/control.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/control.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module control
+
+Top level modules:
+	control
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/control_tb.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/control_tb.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module control_tb_v
+
+Top level modules:
+	control_tb_v
+
+} {} {}}

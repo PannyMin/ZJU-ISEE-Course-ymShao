@@ -1,0 +1,120 @@
+F:/DigitalSystem/lab12_stopwatch/src/timing/timing.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/timing/timing.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module timing
+
+Top level modules:
+	timing
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/button_process/dffre.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/button_process/dffre.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module dffre
+
+Top level modules:
+	dffre
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/button_process/pulse_width_converter.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/button_process/pulse_width_converter.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module pulse_width_converter
+
+Top level modules:
+	pulse_width_converter
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/stopwatch/stopwatch.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/stopwatch/stopwatch.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module stopwatch
+
+Top level modules:
+	stopwatch
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/button_process/control_0.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/button_process/control_0.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module control_0
+
+Top level modules:
+	control_0
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/button_process/button_process_unit.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/button_process/button_process_unit.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module button_process_unit
+
+Top level modules:
+	button_process_unit
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/display/display.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/display/display.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module display
+
+Top level modules:
+	display
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/stopwatch/stopwatch_tb.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/stopwatch/stopwatch_tb.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module stopwatch_tb
+
+Top level modules:
+	stopwatch_tb
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/button_process/synchronizer.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/button_process/synchronizer.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module synchronizer
+
+Top level modules:
+	synchronizer
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/display/edcoder_24.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/display/edcoder_24.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module edcoder_24
+
+Top level modules:
+	edcoder_24
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/display/counter_4.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/display/counter_4.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module counter_4
+
+Top level modules:
+	counter_4
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/button_process/debouncer.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/button_process/debouncer.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module debouncer
+
+Top level modules:
+	debouncer
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/control/control.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/control/control.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module control
+
+Top level modules:
+	control
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module counter_n
+
+Top level modules:
+	counter_n
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/button_process/timer.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/button_process/timer.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module timer
+
+Top level modules:
+	timer
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/display/decode4_7.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/display/decode4_7.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module decode4_7
+
+Top level modules:
+	decode4_7
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/display/mux_4to1.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/display/mux_4to1.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module mux_4to1
+
+Top level modules:
+	mux_4to1
+
+} {} {}}

@@ -1,0 +1,29 @@
+F:/DigitalSystem/lab12_stopwatch/src/timing.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/timing.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module timing
+
+Top level modules:
+	timing
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/counter_bcd.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/counter_bcd.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module counter_bcd
+
+Top level modules:
+	counter_bcd
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/timing_tb.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/timing_tb.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module timing_tb
+
+Top level modules:
+	timing_tb
+
+} {} {}} F:/DigitalSystem/lab12_stopwatch/src/counter_n.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab12_stopwatch/src/counter_n.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module counter_n
+
+Top level modules:
+	counter_n
+
+} {} {}}

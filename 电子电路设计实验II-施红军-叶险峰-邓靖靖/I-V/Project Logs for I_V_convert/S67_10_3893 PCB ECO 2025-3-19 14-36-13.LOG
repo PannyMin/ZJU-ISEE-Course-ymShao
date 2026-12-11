@@ -1,0 +1,5 @@
+Added Component: Designator=Power(POWER PLUG5)
+Added Pin To Net: NetName=+12V Pin=Power-1
+Added Pin To Net: NetName=GND Pin=Power-3
+Added Pin To Net: NetName=-12V Pin=Power-5
+Added Member To Class: ClassName=S67_10_3893 Member=Component Power Header 5

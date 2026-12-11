@@ -1,0 +1,48 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/DigitalSystem/lab1_2_FlowingWaterLight/sim
+vfull_adder
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 F837iWZFnLAh[OV^0<HXC2
+IK;@U`_Wa4R2dP6XY_m[FB1
+Z1 dF:/DigitalSystem/lab5/sim/full_adder
+w1741589678
+8F:/DigitalSystem/lab5/src/full_adder.v
+FF:/DigitalSystem/lab5/src/full_adder.v
+L0 1
+Z2 OL;L;10.4;61
+!s108 1742189630.189000
+!s107 F:/DigitalSystem/lab5/src/full_adder.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab5/src/full_adder.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vfull_adder_tb_v
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 =a:I1RcM[i554;VoT^AS;0
+IjN?@0]3QE]ZD==hmCAQdc0
+R1
+w1687622400
+8F:/DigitalSystem/lab5/src/full_adder_tb.v
+FF:/DigitalSystem/lab5/src/full_adder_tb.v
+L0 8
+R2
+!s108 1742189630.249000
+!s107 F:/DigitalSystem/lab5/src/full_adder_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab5/src/full_adder_tb.v|
+!i113 0
+R3

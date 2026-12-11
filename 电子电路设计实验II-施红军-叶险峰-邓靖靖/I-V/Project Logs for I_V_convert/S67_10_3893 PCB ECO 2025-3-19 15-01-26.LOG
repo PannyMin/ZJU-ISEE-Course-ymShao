@@ -1,0 +1,7 @@
+Added Component: Designator=Rw2(VR5)
+Added Pin To Net: NetName=GND Pin=Rw2-1
+Added Pin To Net: NetName=NetR7_1 Pin=Rw2-2
+Added Pin To Net: NetName=NetR12_2 Pin=R12-2
+Added Pin To Net: NetName=NetR12_2 Pin=Rw2-3
+Added Net: Name=NetR12_2
+Added Member To Class: ClassName=S67_10_3893 Member=Component Rw2 RPot

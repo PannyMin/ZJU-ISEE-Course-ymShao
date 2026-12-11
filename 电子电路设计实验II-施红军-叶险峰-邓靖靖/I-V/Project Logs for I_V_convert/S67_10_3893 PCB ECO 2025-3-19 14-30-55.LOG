@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=-12V Pin=Power-1
+Removed Pin From Net: NetName=GND Pin=Power-3
+Removed Pin From Net: NetName=+12V Pin=Power-5
+Removed Member From Class: ClassName=S67_10_3893 Member=Power

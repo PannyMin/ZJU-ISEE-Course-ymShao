@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Sun Mar 23 11:10:01 2025
+# Process ID: 10740
+# Current directory: F:/DigitalSystem/lab5/vivado/abs_dif.runs/synth_1
+# Command line: vivado.exe -log abs_dif.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source abs_dif.tcl
+# Log file: F:/DigitalSystem/lab5/vivado/abs_dif.runs/synth_1/abs_dif.vds
+# Journal file: F:/DigitalSystem/lab5/vivado/abs_dif.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source abs_dif.tcl -notrace

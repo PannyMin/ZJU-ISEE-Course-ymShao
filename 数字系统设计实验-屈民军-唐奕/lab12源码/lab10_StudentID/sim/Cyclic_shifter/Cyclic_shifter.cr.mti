@@ -1,0 +1,15 @@
+F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module Cyclic_shifter
+
+Top level modules:
+	Cyclic_shifter
+
+} {} {}} F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter_tb.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter_tb.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module Cyclic_shifter_tb
+
+Top level modules:
+	Cyclic_shifter_tb
+
+} {} {}}

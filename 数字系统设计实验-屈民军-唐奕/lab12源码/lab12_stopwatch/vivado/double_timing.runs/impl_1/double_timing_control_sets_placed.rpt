@@ -1,0 +1,77 @@
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
+| Date         : Mon May 19 13:48:45 2025
+| Host         : sym running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file double_timing_control_sets_placed.rpt
+| Design       : double_timing
+| Device       : xc7a35t
+------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Flip-Flop Distribution
+3. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    14 |
+| Unused register locations in slices containing registers |    55 |
++----------------------------------------------------------+-------+
+
+
+2. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               5 |            3 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              38 |           10 |
+| Yes          | No                    | No                     |              10 |            3 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              36 |           14 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+3. Detailed Control Set Information
+-----------------------------------
+
++----------------+----------------------------------------+----------------------------------------+------------------+----------------+
+|  Clock Signal  |              Enable Signal             |            Set/Reset Signal            | Slice Load Count | Bel Load Count |
++----------------+----------------------------------------+----------------------------------------+------------------+----------------+
+|  clk_IBUF_BUFG | bpu_inst/debouncer_inst/div1/pulse1kHz | bpu_inst/debouncer_inst/con/SR[0]      |                1 |              4 |
+|  clk_IBUF_BUFG | control_inst/q_reg[4][0]               | timing_inst1/c2/counter2/SR[0]         |                1 |              4 |
+|  clk_IBUF_BUFG | control_inst/E[0]                      | control_inst/SR[0]                     |                2 |              4 |
+|  clk_IBUF_BUFG | control_inst/q_reg[1][0]               | control_inst/SR[0]                     |                2 |              4 |
+|  clk_IBUF_BUFG | control_inst/q_reg[4]_0[0]             | timing_inst0/c2/counter2/SR[0]         |                2 |              4 |
+|  clk_IBUF_BUFG | timing_inst0/c2/counter1/E[0]          | control_inst/SR[0]                     |                1 |              4 |
+|  clk_IBUF_BUFG | timing_inst0/c2/counter1/q_reg[4]_1[0] | timing_inst0/c2/counter2/SR[0]         |                2 |              4 |
+|  clk_IBUF_BUFG | timing_inst1/c2/counter1/E[0]          | control_inst/SR[0]                     |                1 |              4 |
+|  clk_IBUF_BUFG | timing_inst1/c2/counter1/q_reg[4]_1[0] | timing_inst1/c2/counter2/SR[0]         |                2 |              4 |
+|  clk_IBUF_BUFG |                                        |                                        |                3 |              5 |
+|  clk_IBUF_BUFG |                                        | reset_IBUF                             |                1 |              5 |
+|  clk_IBUF_BUFG | cou1/pulse400Hz                        |                                        |                3 |             10 |
+|  clk_IBUF_BUFG |                                        | bpu_inst/debouncer_inst/div1/pulse1kHz |                4 |             16 |
+|  clk_IBUF_BUFG |                                        | cou1/pulse400Hz                        |                5 |             17 |
++----------------+----------------------------------------+----------------------------------------+------------------+----------------+
+
+
++--------+-----------------------+
+| Fanout | Number of ControlSets |
++--------+-----------------------+
+| 4      |                     9 |
+| 5      |                     2 |
+| 10     |                     1 |
+| 16+    |                     2 |
++--------+-----------------------+
+
+

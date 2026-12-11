@@ -1,0 +1,50 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/DigitalSystem/lab7_time12s/sim/TimerTop
+vCyclic_shifter
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 EHCm6?_g>DjJoZOUK3LoV3
+I;f?_MYQah@=?PW8aHYUa50
+Z1 dF:/DigitalSystem/lab10_StudentID/sim/Cyclic_shifter
+w1744613581
+8F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v
+FF:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v
+L0 1
+Z2 OL;L;10.4;61
+!s108 1744613966.817000
+!s107 F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+n@cyclic_shifter
+vCyclic_shifter_tb
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 UZNi=?eU]@jZafG6B:L<@1
+IodHVlhBQ_l[O[j4d96ldG0
+R1
+w1745213311
+8F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter_tb.v
+FF:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter_tb.v
+L0 2
+R2
+!s108 1745213329.504000
+!s107 F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter_tb.v|
+!i113 0
+R3
+n@cyclic_shifter_tb

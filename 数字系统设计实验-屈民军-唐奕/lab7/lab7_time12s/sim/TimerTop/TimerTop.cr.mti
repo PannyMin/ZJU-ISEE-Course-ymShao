@@ -1,0 +1,43 @@
+F:/DigitalSystem/lab7_time12s/src/dffre.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab7_time12s/src/dffre.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module dffre
+
+Top level modules:
+	dffre
+
+} {} {}} F:/DigitalSystem/lab7_time12s/src/TimerTop.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab7_time12s/src/TimerTop.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module TimerTop
+
+Top level modules:
+	TimerTop
+
+} {} {}} F:/DigitalSystem/lab7_time12s/src/timer.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab7_time12s/src/timer.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module timer
+
+Top level modules:
+	timer
+
+} {} {}} F:/DigitalSystem/lab7_time12s/src/rs.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab7_time12s/src/rs.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module rsff
+
+Top level modules:
+	rsff
+
+} {} {}} F:/DigitalSystem/lab7_time12s/src/counter_n.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab7_time12s/src/counter_n.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module counter_n
+
+Top level modules:
+	counter_n
+
+} {} {}} F:/DigitalSystem/lab7_time12s/src/TimerTop_tb.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab7_time12s/src/TimerTop_tb.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module TimerTop_tb_v
+
+Top level modules:
+	TimerTop_tb_v
+
+} {} {}}

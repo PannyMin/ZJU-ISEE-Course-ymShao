@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Tue Apr 29 19:42:24 2025
+# Process ID: 26676
+# Current directory: F:/DigitalSystem/lab11_botton_process_unit/vivado/button_process.runs/synth_1
+# Command line: vivado.exe -log button_process_test.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source button_process_test.tcl
+# Log file: F:/DigitalSystem/lab11_botton_process_unit/vivado/button_process.runs/synth_1/button_process_test.vds
+# Journal file: F:/DigitalSystem/lab11_botton_process_unit/vivado/button_process.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source button_process_test.tcl -notrace

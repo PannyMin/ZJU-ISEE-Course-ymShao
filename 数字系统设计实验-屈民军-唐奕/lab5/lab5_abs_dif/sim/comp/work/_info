@@ -1,0 +1,48 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/DigitalSystem/lab5/sim/mux_2to1
+vcomp
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 g3KM>XAPAJ1?eU1>K3K?71
+IWG[O=<PcM@goBJeSF9oXM0
+Z1 dF:/DigitalSystem/lab5/sim/comp
+w1742193091
+8F:/DigitalSystem/lab5/src/comp.v
+FF:/DigitalSystem/lab5/src/comp.v
+L0 1
+Z2 OL;L;10.4;61
+!s108 1742193210.089000
+!s107 F:/DigitalSystem/lab5/src/comp.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab5/src/comp.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vcomp_tb
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 7EK<<:ZX[>I?PJ[T9nEAF0
+INL^]ik]RP9lVCae7enB5X1
+R1
+w1687622400
+8F:/DigitalSystem/lab5/src/comp_tb.v
+FF:/DigitalSystem/lab5/src/comp_tb.v
+L0 8
+R2
+!s108 1742193210.051000
+!s107 F:/DigitalSystem/lab5/src/comp_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab5/src/comp_tb.v|
+!i113 0
+R3

@@ -1,0 +1,48 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/DigitalSystem/lab7_time12s/sim
+vdffre
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 amWIh<dQedVhOZe^N@LS^0
+Id87U0U9?412gQ2ndNLLON0
+Z1 dF:/DigitalSystem/lab7_time12s/sim/dffre
+w1743406452
+8F:\DigitalSystem\lab7_time12s\src\dffre.v
+FF:\DigitalSystem\lab7_time12s\src\dffre.v
+L0 1
+Z2 OL;L;10.4;61
+!s108 1743406457.986000
+!s107 F:\DigitalSystem\lab7_time12s\src\dffre.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:\DigitalSystem\lab7_time12s\src\dffre.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vdffre_tb_v
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 fCAXb^_dl9Z8S_4H?RZO;3
+IOOm:PFgR98Jb`4PZR1=TQ1
+R1
+w1687622400
+8F:/DigitalSystem/lab7_time12s/src/dffre_tb.v
+FF:/DigitalSystem/lab7_time12s/src/dffre_tb.v
+L0 14
+R2
+!s108 1743406417.883000
+!s107 F:/DigitalSystem/lab7_time12s/src/dffre_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab7_time12s/src/dffre_tb.v|
+!i113 0
+R3

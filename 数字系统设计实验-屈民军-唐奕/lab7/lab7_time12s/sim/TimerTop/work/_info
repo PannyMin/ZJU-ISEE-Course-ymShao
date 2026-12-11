@@ -1,0 +1,126 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/DigitalSystem/lab7_time12s/sim/timer
+vcounter_n
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 Y60TbLR1]YoWd>KAM_j671
+I]W59U^SOLO4EETYz3hH@C1
+Z1 dF:/DigitalSystem/lab7_time12s/sim/TimerTop
+w1744032455
+8F:/DigitalSystem/lab7_time12s/src/counter_n.v
+FF:/DigitalSystem/lab7_time12s/src/counter_n.v
+L0 1
+Z2 OL;L;10.4;61
+!s108 1744034395.979000
+!s107 F:/DigitalSystem/lab7_time12s/src/counter_n.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab7_time12s/src/counter_n.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vdffre
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 amWIh<dQedVhOZe^N@LS^0
+IVU3mdFDF9BSjhETPFVC`A3
+R1
+w1743406452
+8F:/DigitalSystem/lab7_time12s/src/dffre.v
+FF:/DigitalSystem/lab7_time12s/src/dffre.v
+L0 1
+R2
+!s108 1744034396.140000
+!s107 F:/DigitalSystem/lab7_time12s/src/dffre.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab7_time12s/src/dffre.v|
+!i113 0
+R3
+vrsff
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 DDL6`ka<k<ZW1hdGg8GMI2
+IJa]BLh^nZP:lP>kQh6H;`3
+R1
+w1743403147
+8F:/DigitalSystem/lab7_time12s/src/rs.v
+FF:/DigitalSystem/lab7_time12s/src/rs.v
+L0 1
+R2
+!s108 1744034396.299000
+!s107 F:/DigitalSystem/lab7_time12s/src/rs.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab7_time12s/src/rs.v|
+!i113 0
+R3
+vtimer
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 X;lmlTPAU@Ei>hmbMgjRV1
+Ilm3N1_JbB^THM<BM_3bZc0
+R1
+w1744032632
+8F:/DigitalSystem/lab7_time12s/src/timer.v
+FF:/DigitalSystem/lab7_time12s/src/timer.v
+L0 1
+R2
+!s108 1744034396.467000
+!s107 F:/DigitalSystem/lab7_time12s/src/timer.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab7_time12s/src/timer.v|
+!i113 0
+R3
+vTimerTop
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 C;[MaQZ6JCma?WL0_P^m92
+I;49RV`S2FlW<<4eVbiFh03
+R1
+w1744034418
+8F:/DigitalSystem/lab7_time12s/src/TimerTop.v
+FF:/DigitalSystem/lab7_time12s/src/TimerTop.v
+L0 1
+R2
+!s108 1744034424.958000
+!s107 F:/DigitalSystem/lab7_time12s/src/TimerTop.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab7_time12s/src/TimerTop.v|
+!i113 0
+R3
+n@timer@top
+vTimerTop_tb_v
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 @N1:z1Ad5<6kS^JV[>VWz0
+IRU3oaLMBZ70C<X_bWbgf93
+R1
+w1708389394
+8F:/DigitalSystem/lab7_time12s/src/TimerTop_tb.v
+FF:/DigitalSystem/lab7_time12s/src/TimerTop_tb.v
+L0 17
+R2
+!s108 1744034395.758000
+!s107 F:/DigitalSystem/lab7_time12s/src/TimerTop_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab7_time12s/src/TimerTop_tb.v|
+!i113 0
+R3
+n@timer@top_tb_v

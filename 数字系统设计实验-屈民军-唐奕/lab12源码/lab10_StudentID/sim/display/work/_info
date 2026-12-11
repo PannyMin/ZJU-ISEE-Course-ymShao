@@ -1,0 +1,124 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/DigitalSystem/lab10_StudentID/sim/Cyclic_shifter
+vcounter_4
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 [?Yf4]NWZlL8>3dczbX763
+I;iQT_BANG@_VjVW1F6P[92
+Z1 dF:/DigitalSystem/lab10_StudentID/sim/display
+w1745214431
+8F:/DigitalSystem/lab10_StudentID/src/counter_4.v
+FF:/DigitalSystem/lab10_StudentID/src/counter_4.v
+L0 1
+Z2 OL;L;10.4;61
+!s108 1747538079.569000
+!s107 F:/DigitalSystem/lab10_StudentID/src/counter_4.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/counter_4.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vdecode4_7
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 Xm[1:8X[N^;NeNKOLDSJJ3
+IW=PeA6HbFNnOOa[Xj`d4a1
+R1
+w1747537603
+8F:/DigitalSystem/lab10_StudentID/src/decode4_7.v
+FF:/DigitalSystem/lab10_StudentID/src/decode4_7.v
+L0 1
+R2
+!s108 1747538079.607000
+!s107 F:/DigitalSystem/lab10_StudentID/src/decode4_7.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/decode4_7.v|
+!i113 0
+R3
+vdisplay
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 1za5Qm9ZLWA7JeR[fJSb50
+I2P9]MNNoCIDC;cFh3KbgA2
+R1
+w1746260298
+8F:/DigitalSystem/lab10_StudentID/src/display.v
+FF:/DigitalSystem/lab10_StudentID/src/display.v
+L0 1
+R2
+!s108 1747538079.646000
+!s107 F:/DigitalSystem/lab10_StudentID/src/display.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/display.v|
+!i113 0
+R3
+vdisplay_tb_v
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 hzZH6eXd92nZZ=Z2;X^j<0
+IgI>kYflT`oncmgz6Ih^?52
+R1
+w1708389391
+8F:/DigitalSystem/lab10_StudentID/src/display_tb .v
+FF:/DigitalSystem/lab10_StudentID/src/display_tb .v
+L0 8
+R2
+!s108 1747538079.686000
+!s107 F:/DigitalSystem/lab10_StudentID/src/display_tb .v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/display_tb .v|
+!i113 0
+R3
+vedcoder_24
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 RBA9glkeUKGAd?ZM<<Yoo2
+IjA`=m6JjVRJKF:?9?H?Fl3
+R1
+w1745216230
+8F:/DigitalSystem/lab10_StudentID/src/edcoder_24.v
+FF:/DigitalSystem/lab10_StudentID/src/edcoder_24.v
+L0 1
+R2
+!s108 1747538079.724000
+!s107 F:/DigitalSystem/lab10_StudentID/src/edcoder_24.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/edcoder_24.v|
+!i113 0
+R3
+vmux_4to1
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 bN@=oV5dXU@E6lEKgz7^V1
+I8LmEDnn^GlT<^3:z:4DbQ2
+R1
+w1745215238
+8F:/DigitalSystem/lab10_StudentID/src/mux_4to1.v
+FF:/DigitalSystem/lab10_StudentID/src/mux_4to1.v
+L0 1
+R2
+!s108 1747538079.460000
+!s107 F:/DigitalSystem/lab10_StudentID/src/mux_4to1.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/mux_4to1.v|
+!i113 0
+R3

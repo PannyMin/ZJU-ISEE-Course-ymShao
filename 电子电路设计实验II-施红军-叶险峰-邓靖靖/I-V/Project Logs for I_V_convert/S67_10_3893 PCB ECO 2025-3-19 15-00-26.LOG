@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=GND Pin=Rw2-2
+Removed Pin From Net: NetName=NetR7_1 Pin=Rw2-3
+Removed Member From Class: ClassName=S67_10_3893 Member=Rw2

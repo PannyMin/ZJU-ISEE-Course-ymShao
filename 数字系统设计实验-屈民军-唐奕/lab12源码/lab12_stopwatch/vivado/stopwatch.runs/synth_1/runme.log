@@ -1,0 +1,450 @@
+
+*** Running vivado
+    with args -log stopwatch.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source stopwatch.tcl
+
+
+****** Vivado v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source stopwatch.tcl -notrace
+Command: synth_design -top stopwatch -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 22880 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 347.508 ; gain = 103.684
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'stopwatch' [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/stopwatch.v:1]
+	Parameter sim bound to: 0 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'counter_n' [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v:1]
+	Parameter n bound to: 250000 - type: integer 
+	Parameter counter_bits bound to: 18 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'counter_n' (1#1) [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v:1]
+INFO: [Synth 8-638] synthesizing module 'counter_n__parameterized0' [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v:1]
+	Parameter n bound to: 40 - type: integer 
+	Parameter counter_bits bound to: 6 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'counter_n__parameterized0' (1#1) [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v:1]
+INFO: [Synth 8-638] synthesizing module 'button_process_unit' [F:/DigitalSystem/lab12_stopwatch/src/button_process/button_process_unit.v:1]
+	Parameter sim bound to: 0 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'synchronizer' [F:/DigitalSystem/lab12_stopwatch/src/button_process/synchronizer.v:1]
+INFO: [Synth 8-638] synthesizing module 'dffre' [F:/DigitalSystem/lab12_stopwatch/src/button_process/dffre.v:1]
+	Parameter n bound to: 1 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'dffre' (2#1) [F:/DigitalSystem/lab12_stopwatch/src/button_process/dffre.v:1]
+INFO: [Synth 8-256] done synthesizing module 'synchronizer' (3#1) [F:/DigitalSystem/lab12_stopwatch/src/button_process/synchronizer.v:1]
+INFO: [Synth 8-638] synthesizing module 'debouncer' [F:/DigitalSystem/lab12_stopwatch/src/button_process/debouncer.v:1]
+	Parameter sim bound to: 0 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'counter_n__parameterized1' [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v:1]
+	Parameter n bound to: 100000 - type: integer 
+	Parameter counter_bits bound to: 17 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'counter_n__parameterized1' (3#1) [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v:1]
+INFO: [Synth 8-638] synthesizing module 'timer' [F:/DigitalSystem/lab12_stopwatch/src/button_process/timer.v:1]
+	Parameter n bound to: 9 - type: integer 
+	Parameter counter_bits bound to: 4 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'timer' (4#1) [F:/DigitalSystem/lab12_stopwatch/src/button_process/timer.v:1]
+INFO: [Synth 8-638] synthesizing module 'control_0' [F:/DigitalSystem/lab12_stopwatch/src/button_process/control_0.v:1]
+	Parameter LOW bound to: 0 - type: integer 
+	Parameter WAIT_HIGH bound to: 1 - type: integer 
+	Parameter HIGH bound to: 2 - type: integer 
+	Parameter WAIT_LOW bound to: 3 - type: integer 
+INFO: [Synth 8-226] default block is never used [F:/DigitalSystem/lab12_stopwatch/src/button_process/control_0.v:11]
+INFO: [Synth 8-256] done synthesizing module 'control_0' (5#1) [F:/DigitalSystem/lab12_stopwatch/src/button_process/control_0.v:1]
+INFO: [Synth 8-256] done synthesizing module 'debouncer' (6#1) [F:/DigitalSystem/lab12_stopwatch/src/button_process/debouncer.v:1]
+INFO: [Synth 8-638] synthesizing module 'pulse_width_converter' [F:/DigitalSystem/lab12_stopwatch/src/button_process/pulse_width_converter.v:1]
+	Parameter n bound to: 1 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'pulse_width_converter' (7#1) [F:/DigitalSystem/lab12_stopwatch/src/button_process/pulse_width_converter.v:1]
+INFO: [Synth 8-256] done synthesizing module 'button_process_unit' (8#1) [F:/DigitalSystem/lab12_stopwatch/src/button_process/button_process_unit.v:1]
+INFO: [Synth 8-638] synthesizing module 'control' [F:/DigitalSystem/lab12_stopwatch/src/control/control.v:1]
+	Parameter RESET bound to: 0 - type: integer 
+	Parameter TIMING bound to: 1 - type: integer 
+	Parameter STOP bound to: 2 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'control' (9#1) [F:/DigitalSystem/lab12_stopwatch/src/control/control.v:1]
+INFO: [Synth 8-638] synthesizing module 'timing' [F:/DigitalSystem/lab12_stopwatch/src/timing/timing.v:1]
+INFO: [Synth 8-638] synthesizing module 'counter_n__parameterized2' [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v:1]
+	Parameter n bound to: 10 - type: integer 
+	Parameter counter_bits bound to: 4 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'counter_n__parameterized2' (9#1) [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/counter_n.v:1]
+INFO: [Synth 8-638] synthesizing module 'counter_bcd' [F:/DigitalSystem/lab12_stopwatch/src/timing/counter_bcd.v:1]
+	Parameter qMaxValue bound to: 8'b01011001 
+INFO: [Synth 8-256] done synthesizing module 'counter_bcd' (10#1) [F:/DigitalSystem/lab12_stopwatch/src/timing/counter_bcd.v:1]
+INFO: [Synth 8-256] done synthesizing module 'timing' (11#1) [F:/DigitalSystem/lab12_stopwatch/src/timing/timing.v:1]
+INFO: [Synth 8-638] synthesizing module 'display' [F:/DigitalSystem/lab12_stopwatch/src/display/display.v:1]
+INFO: [Synth 8-638] synthesizing module 'mux_4to1' [F:/DigitalSystem/lab12_stopwatch/src/display/mux_4to1.v:1]
+INFO: [Synth 8-256] done synthesizing module 'mux_4to1' (12#1) [F:/DigitalSystem/lab12_stopwatch/src/display/mux_4to1.v:1]
+WARNING: [Synth 8-689] width (3) of port connection 'addr' does not match port width (2) of module 'mux_4to1' [F:/DigitalSystem/lab12_stopwatch/src/display/display.v:11]
+INFO: [Synth 8-638] synthesizing module 'counter_4' [F:/DigitalSystem/lab12_stopwatch/src/display/counter_4.v:1]
+INFO: [Synth 8-256] done synthesizing module 'counter_4' (13#1) [F:/DigitalSystem/lab12_stopwatch/src/display/counter_4.v:1]
+WARNING: [Synth 8-689] width (3) of port connection 'q' does not match port width (4) of module 'counter_4' [F:/DigitalSystem/lab12_stopwatch/src/display/display.v:13]
+INFO: [Synth 8-638] synthesizing module 'decode4_7' [F:/DigitalSystem/lab12_stopwatch/src/display/decode4_7.v:1]
+INFO: [Synth 8-256] done synthesizing module 'decode4_7' (14#1) [F:/DigitalSystem/lab12_stopwatch/src/display/decode4_7.v:1]
+INFO: [Synth 8-638] synthesizing module 'edcoder_24' [F:/DigitalSystem/lab12_stopwatch/src/display/edcoder_24.v:1]
+INFO: [Synth 8-256] done synthesizing module 'edcoder_24' (15#1) [F:/DigitalSystem/lab12_stopwatch/src/display/edcoder_24.v:1]
+WARNING: [Synth 8-689] width (3) of port connection 'in' does not match port width (2) of module 'edcoder_24' [F:/DigitalSystem/lab12_stopwatch/src/display/display.v:17]
+INFO: [Synth 8-256] done synthesizing module 'display' (16#1) [F:/DigitalSystem/lab12_stopwatch/src/display/display.v:1]
+INFO: [Synth 8-256] done synthesizing module 'stopwatch' (17#1) [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/stopwatch.v:1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 399.527 ; gain = 155.703
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 399.527 ; gain = 155.703
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/stopwatch.xdc]
+Finished Parsing XDC File [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/stopwatch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [F:/DigitalSystem/lab12_stopwatch/src/stopwatch/stopwatch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/stopwatch_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/stopwatch_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 733.855 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 733.855 ; gain = 490.031
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 733.855 ; gain = 490.031
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 733.855 ; gain = 490.031
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6014] Unused sequential element q_reg was removed.  [F:/DigitalSystem/lab12_stopwatch/src/button_process/timer.v:7]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 733.855 ; gain = 490.031
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
+	   2 Input     17 Bit       Adders := 1     
+	   2 Input      6 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 6     
++---Registers : 
+	               18 Bit    Registers := 1     
+	               17 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 6     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+	   2 Input     17 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 5     
+	   4 Input      4 Bit        Muxes := 2     
+	   7 Input      2 Bit        Muxes := 1     
+	   6 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 4     
+	  11 Input      1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module counter_n 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+Module counter_n__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      6 Bit       Adders := 1     
++---Registers : 
+	                6 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      6 Bit        Muxes := 1     
+Module dffre 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module counter_n__parameterized1 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     17 Bit       Adders := 1     
++---Registers : 
+	               17 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     17 Bit        Muxes := 1     
+Module timer 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	                4 Bit    Registers := 1     
+Module control_0 
+Detailed RTL Component Info : 
++---Registers : 
+	                2 Bit    Registers := 1     
++---Muxes : 
+	   7 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 2     
+Module pulse_width_converter 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module control 
+Detailed RTL Component Info : 
++---Registers : 
+	                2 Bit    Registers := 1     
++---Muxes : 
+	   6 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 2     
+Module counter_n__parameterized2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	                4 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      4 Bit        Muxes := 1     
+Module mux_4to1 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input      4 Bit        Muxes := 1     
+Module counter_4 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	                4 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      4 Bit        Muxes := 1     
+Module decode4_7 
+Detailed RTL Component Info : 
++---Muxes : 
+	  11 Input      1 Bit        Muxes := 7     
+Module edcoder_24 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input      4 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6014] Unused sequential element bpu_inst/debouncer_inst/timer10ms/q_reg was removed.  [F:/DigitalSystem/lab12_stopwatch/src/button_process/timer.v:7]
+WARNING: [Synth 8-3332] Sequential element (display_inst/count/q_reg[3]) is unused and will be removed from module stopwatch.
+WARNING: [Synth 8-3332] Sequential element (display_inst/count/q_reg[2]) is unused and will be removed from module stopwatch.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 733.855 ; gain = 490.031
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 733.855 ; gain = 490.031
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 748.000 ; gain = 504.176
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 750.312 ; gain = 506.488
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 750.312 ; gain = 506.488
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 750.312 ; gain = 506.488
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 750.312 ; gain = 506.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 750.312 ; gain = 506.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 750.312 ; gain = 506.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 750.312 ; gain = 506.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     9|
+|3     |LUT1   |    10|
+|4     |LUT2   |    10|
+|5     |LUT3   |     8|
+|6     |LUT4   |    28|
+|7     |LUT5   |     6|
+|8     |LUT6   |    16|
+|9     |FDRE   |    70|
+|10    |IBUF   |     3|
+|11    |OBUF   |    12|
++------+-------+------+
+
+Report Instance Areas: 
++------+-------------------+----------------------------+------+
+|      |Instance           |Module                      |Cells |
++------+-------------------+----------------------------+------+
+|1     |top                |                            |   173|
+|2     |  bpu_inst         |button_process_unit         |    50|
+|3     |    debouncer_inst |debouncer                   |    47|
+|4     |      con          |control_0                   |     8|
+|5     |      div1         |counter_n__parameterized1   |    30|
+|6     |      timer10ms    |timer                       |     9|
+|7     |    pwc            |pulse_width_converter       |     1|
+|8     |    synch          |synchronizer                |     2|
+|9     |      d1           |dffre                       |     1|
+|10    |      d2           |dffre_3                     |     1|
+|11    |  control_inst     |control                     |     6|
+|12    |  cou1             |counter_n                   |    29|
+|13    |  cou2             |counter_n__parameterized0   |    15|
+|14    |  display_inst     |display                     |     8|
+|15    |    count          |counter_4                   |     8|
+|16    |  timing_inst      |timing                      |    49|
+|17    |    c1             |counter_n__parameterized2   |     9|
+|18    |    c2             |counter_bcd                 |    32|
+|19    |      counter1     |counter_n__parameterized2_1 |    17|
+|20    |      counter2     |counter_n__parameterized2_2 |    15|
+|21    |    c3             |counter_n__parameterized2_0 |     8|
++------+-------------------+----------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 750.312 ; gain = 506.488
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:08 ; elapsed = 00:00:12 . Memory (MB): peak = 750.312 ; gain = 172.160
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 750.312 ; gain = 506.488
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+53 Infos, 7 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 750.312 ; gain = 519.527
+INFO: [Common 17-1381] The checkpoint 'F:/DigitalSystem/lab12_stopwatch/vivado/stopwatch.runs/synth_1/stopwatch.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file stopwatch_utilization_synth.rpt -pb stopwatch_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 750.312 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Sat May  3 20:31:50 2025...

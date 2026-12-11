@@ -1,0 +1,2238 @@
+Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+Started @ 2025 Mar 18 (Tue):  19:12:38
+Workflow: Port plane extraction
+Operation: [acis, pba, bg, port-extract]
+Architecture: Windows, ID: AMD64
+System Windows-64bit
+Using processor group 0/1
+HEX Mesh information:
+[Global mesh]
+	global O(0 0 0) 	global S(110 66 126) Z(914759)
+FARM allocation scheme: BBM
+======================================================
+ - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+ - desired group         : 0, sockets = 0
+ - num cores available   : 20
+ - num accessible procs  : 20
+ - num logical procs     : 20
+ - affinity (main thread): 1111111111 1111111111 
+ - sockets               : 0
+ - potential cores       : 0,2,4,6,8,10,12,14,16,18
+ - affinity              : 1111111111
+ - active cores          : 0,2,4,6,8,10,12,14,16,18
+ - hyperthreading        : on
+ - allowed socket ids    : 0
+ - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+ - used mask (string)    : 1010101010 1010101010 
+======================================================
+
+===============================
+Port preparation
+Version 2020.0 (build 20190925)
+PBA version 2019092520
+2025 Mar 18 (Tue):  19:12:38
+===============================
+
+==========================
+Finished port preparation.
+==========================
+
+Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+Started @ 2025 Mar 18 (Tue):  19:12:39
+Workflow: PBA matrix coefficients
+Operation: [acis, fpba, meshfill, bg, port-path, port-domain, tst, tst-nextgen, coeff, surface-imp]
+Architecture: Windows, ID: AMD64
+System Windows-64bit
+Using processor group 0/1
+HEX Mesh information:
+[Global mesh]
+	global O(0 0 0) 	global S(24 16 4) Z(1535)
+FARM allocation scheme: BBM
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+2025 Mar 18 (Tue):  19:12:39
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+======================================================
+ - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+ - desired group         : 0, sockets = 0
+ - num cores available   : 20
+ - num accessible procs  : 20
+ - num logical procs     : 20
+ - affinity (main thread): 1111111111 1111111111 
+ - sockets               : 0
+ - potential cores       : 0,2,4,6,8,10,12,14,16,18
+ - affinity              : 1111111111
+ - active cores          : 0,2,4,6,8,10,12,14,16,18
+ - hyperthreading        : on
+ - allowed socket ids    : 0
+ - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+ - used mask (string)    : 1010101010 1010101010 
+======================================================
+
+===============================
+Matrix computation (PBA)
+	[PBA version: default]
+Version 2020.0 (build 20190925)
+PBA version 2019092520
+2025 Mar 18 (Tue):  19:12:39
+===============================
+
+----------------------------------------------
+Used point accuracy enhancement value: 75.00%.
+----------------------------------------------
+
+==================================================================================================
+== CST Matrix Calculation Priority Log                                                          ==
+==================================================================================================
+ 
+Priorities are sorted in ascending order beginning with the lowest priority
+ 
+Priority:   1, shape   7: </cst/Boundaries/> Up^Z, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   6: </cst/Boundaries/> Up^Y, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   5: </cst/Boundaries/> Up^X, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   4: </cst/Boundaries/> Low^Z, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   3: </cst/Boundaries/> Low^Y, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   2: </cst/Boundaries/> Low^X, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   2, shape   1: component1:solid1__1_0, material: PEC, float:   0.00e+00, 2D/3D-geometry: true, wire: false, sheet: false, human: false, PEC:  true, SI: false, face port:   0, feature ID:      -1
+ 
+==================================================================================================
+ 
+================================================================================================
+General settings
+	PBA version: default
+------------------------------------------------------------------------------------------------
+Geometry processor:default
+	Geo accuracy: 75.000000
+	PEC background is represented by CAD geometry: false
+	Watertightness check: true
+	Self intersection check: false
+	Inheritance (all): false
+	Normal dominance (all): false
+	Normal dominance (ports): false
+	Flanges hollow: true
+	One shape per flange: false
+------------------------------------------------------------------------------------------------
+Connectivity settings
+	Workflow selection: 0
+	Workflow version: 20180101
+	Gap detection: true
+	Gap detection version: 2
+	TST version: 2
+	QQ workflow: true
+	CoCo workflow: true
+	Legacy topology: false
+	Connectivity check: false
+------------------------------------------------------------------------------------------------
+Geometry processing log
+	no entries
+================================================================================================
+Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+FARM/Meshfill cache is set to 8 (local FI domains: 1, dynamic: false)
+ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+=============================================================
+Hex cell analyzer settings:
+	max number of E fields per mesh edge: 2
+	max number of H fields per mesh face: 4
+	supporting dual grid: false
+	performance improvement: ROI limit: true
+	performance improvement: ROI threshold: 2
+	performance improvement: single topology extraction: true
+	performance improvement: pre-categorize cell volume: true
+	periodic align: 0
+	periodic cells: true
+=============================================================
+
+------------------------------------------------------------------------------
++++++++++++++++++++++++++++++++++++++++++++++++++++++
+settings for port mode calculation
++++++++++++++++++++++++++++++++++++++++++++++++++++++
+PBA fill limit is applied in inverse mode.
+PBA fill limit is applied on faces filled with at least 99.00% metal material.
+--------------------------------------------------------------
+detailed accuracy settings:
+--------------------------------------------------------------
+augmented fill limit:       true
+augmented fill limit value: 99.00
+automatic fill limit:       true
+early fill limit:           true
+inverse fill limit:         true
+model complexity:           0.00
+legacy 2015:                false
+fixed point accuracy:       false
+minimum point accuracy:     0
+mesh step inheritance:      false
+accuracy mode:              
+------------------------------------------------------------------------------
+
+=================================
+Finished matrix computation (PBA)
+=================================
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+2025 Mar 18 (Tue):  19:12:40
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+--------------------------------
+# of staircase filled cells: 0
+# of staircase filled areas: 0
+# of staircase filled edges: 0
+# of faces above fill limit: 0
+# of edges with FPBA topology: 0
+--------------------------------
+
+Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+Started @ 2025 Mar 18 (Tue):  19:12:43
+Workflow: QQ-Facets
+Operation: [acis, fpba, bg]
+Architecture: Windows, ID: AMD64
+System Windows-64bit
+Using processor group 0/1
+HEX Mesh information:
+[Global mesh]
+	global O(0 0 0) 	global S(110 66 126) Z(914759)
+FARM allocation scheme: BBM
+======================================================
+ - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+ - desired group         : 0, sockets = 0
+ - num cores available   : 20
+ - num accessible procs  : 20
+ - num logical procs     : 20
+ - affinity (main thread): 1111111111 1111111111 
+ - sockets               : 0
+ - potential cores       : 0,2,4,6,8,10,12,14,16,18
+ - affinity              : 1111111111
+ - active cores          : 0,2,4,6,8,10,12,14,16,18
+ - hyperthreading        : on
+ - allowed socket ids    : 0
+ - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+ - used mask (string)    : 1010101010 1010101010 
+======================================================
+
+========================================================================
+Processing CAD model (for field results)
+	[Improved internal geometry representation]
+	[Accuracy improvement for long shapes in inhomogeneous mesh regions]
+Version 2020.0 (build 20190925)
+PBA version 2019092520
+2025 Mar 18 (Tue):  19:12:43
+========================================================================
+
+===========================================
+Finished CAD processing (for field results)
+===========================================
+
+========================================================================
+Processing CAD model
+	[Improved internal geometry representation]
+	[Accuracy improvement for long shapes in inhomogeneous mesh regions]
+Version 2020.0 (build 20190925)
+PBA version 2019092520
+2025 Mar 18 (Tue):  19:12:43
+========================================================================
+
+---------------------------------------------
+Used point accuracy enhancement value: 0.00%.
+---------------------------------------------
+
+=============================================================================
+Mesh statistics:
+-----------------------------------------------------------------------------
+Minimum edge length (x): 0.5 @ mesh line 63 (x)
+Maximum edge length (x): 1.57 @ mesh line 51 (x)
+Minimum face area (x): 0.0432 @ mesh lines 38 | 16 (y | z)
+Maximum face area (x): 2.38 @ mesh lines 32 | 10 (y | z)
+Minimum edge length (y): 0.5 @ mesh line 38 (y)
+Maximum edge length (y): 1.55 @ mesh line 32 (y)
+Minimum face area (y): 0.0432 @ mesh lines 16 | 63 (z | x)
+Maximum face area (y): 2.42 @ mesh lines 10 | 51 (z | x)
+Minimum edge length (z): 0.0864 @ mesh line 16 (z)
+Maximum edge length (z): 1.54 @ mesh line 10 (z)
+Minimum face area (z): 0.25 @ mesh lines 63 | 38 (x | y)
+Maximum face area (z): 2.43 @ mesh lines 51 | 32 (x | y)
+Maximum mesh face aspect ratio (x): 17.9 : 1.0  @ mesh lines 32 | 16 (y | z)
+Maximum mesh face aspect ratio (y): 18.2 : 1.0  @ mesh lines 16 | 51 (z | x)
+Maximum mesh face aspect ratio (z): 3.15 : 1.0  @ mesh lines 51 | 38 (x | y)
+=============================================================================
+
+============================================================================
+Available resources to store TST cells: 2146568887 (234659.24% of mesh size)
+============================================================================
+
+==================================================================================================
+== CST Matrix Calculation Priority Log                                                          ==
+==================================================================================================
+ 
+Priorities are sorted in ascending order beginning with the lowest priority
+ 
+Priority:   1, shape   7: </cst/Boundaries/> Up^Z, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   6: </cst/Boundaries/> Up^Y, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   5: </cst/Boundaries/> Up^X, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   4: </cst/Boundaries/> Low^Z, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   3: </cst/Boundaries/> Low^Y, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   1, shape   2: </cst/Boundaries/> Low^X, material: air_0, float:   0.00e+00, 2D/3D-geometry: false, wire: false, sheet:  true, human: false, PEC: false, SI: false, face port:   0, feature ID:      -1
+Priority:   2, shape   1: component1:solid1, material: PEC, float:   0.00e+00, 2D/3D-geometry: true, wire: false, sheet: false, human: false, PEC:  true, SI: false, face port:   0, feature ID:      -1
+ 
+==================================================================================================
+ 
+================================================================================================
+General settings
+	PBA version: default
+------------------------------------------------------------------------------------------------
+Geometry processor:default
+	Geo accuracy: 0.000000
+	PEC background is represented by CAD geometry: false
+	Watertightness check: true
+	Self intersection check: false
+	Inheritance (all): false
+	Normal dominance (all): false
+	Normal dominance (ports): false
+	Flanges hollow: true
+	One shape per flange: false
+------------------------------------------------------------------------------------------------
+Connectivity settings
+	Workflow selection: 0
+	Workflow version: 20190101
+	Gap detection: true
+	Gap detection version: 2
+	TST version: 2
+	QQ workflow: true
+	CoCo workflow: true
+	Legacy topology: false
+	Connectivity check: true
+------------------------------------------------------------------------------------------------
+Geometry processing log
+	no entries
+================================================================================================
+=======================
+Finished CAD processing
+=======================
+
+------------------------------------------------------------
+Parallelization Info
+------------------------------------------------------------
+Hyperthreading: active: true, used: false
+Number of concurrent threads: 10
+Number of node domains: 20
+Number of mesh fill domains: 48
+Memory downscale: 1
+CPU load: 100.00%
+Emptiness: 0.00%
+Hex mesh complexity: 0.88562
+Geometric complexity: 0.00056
+------------------------------------------------------------
+Node order
+8, 6, 14, 7, 5, 9, 18, 12, 17, 10, 15, 19, 13, 1, 11, 16, 
+4, 3, 2, 0
+------------------------------------------------------------
+
+------------------------------------
+Mesh: # of points excl. TSTs: 914760
+      # of points incl. TSTs: 914760
+------------------------------------
+
+1xN000:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:53
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(0 0 0) 	global S(43 23 40) Z(39559)
+         [Extended mesh]
+         	extended O(0 0 0) 	extended S(44 24 41) Z(43295)
+         FARM allocation scheme: BBM
+1xN000:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:53
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN000:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN000:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:53
+         ===============================
+
+1xN000:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN000:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN000:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 8 (local FI domains: 8, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN000:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN000:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN000:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN000:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:55
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN001:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:50
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(0 21 0) 	global S(43 24 40) Z(41279)
+         [Extended mesh]
+         	extended O(0 20 0) 	extended S(44 26 41) Z(46903)
+         FARM allocation scheme: BBM
+1xN001:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:50
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN001:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN001:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:50
+         ===============================
+
+1xN001:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN001:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN001:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN001:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN001:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN001:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN001:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:53
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN002:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:53
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(0 43 0) 	global S(43 23 40) Z(39559)
+         [Extended mesh]
+         	extended O(0 42 0) 	extended S(44 24 41) Z(43295)
+         FARM allocation scheme: BBM
+1xN002:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:53
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN002:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN002:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:53
+         ===============================
+
+1xN002:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN002:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN002:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 8 (local FI domains: 4, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN002:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN002:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN002:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN002:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:54
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN003:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:52
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(0 0 38) 	global S(43 34 26) Z(38011)
+         [Extended mesh]
+         	extended O(0 0 37) 	extended S(44 35 28) Z(43119)
+         FARM allocation scheme: BBM
+1xN003:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:52
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN003:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN003:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:52
+         ===============================
+
+1xN003:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN003:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN003:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 8 (local FI domains: 8, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN003:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN003:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN003:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN003:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:56
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN004:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:52
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(0 32 38) 	global S(43 34 26) Z(38011)
+         [Extended mesh]
+         	extended O(0 31 37) 	extended S(44 35 28) Z(43119)
+         FARM allocation scheme: BBM
+1xN004:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:52
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN004:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN004:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:52
+         ===============================
+
+1xN004:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN004:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN004:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 8 (local FI domains: 8, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN004:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN004:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN004:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN004:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:55
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN005:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:44
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(41 0 0) 	global S(28 66 33) Z(60983)
+         [Extended mesh]
+         	extended O(40 0 0) 	extended S(30 66 34) Z(67319)
+         FARM allocation scheme: BBM
+1xN005:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:44
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN005:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN005:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:45
+         ===============================
+
+1xN005:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN005:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN005:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN005:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN005:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN005:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN005:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:52
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN006:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:44
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(41 0 31) 	global S(28 66 33) Z(60983)
+         [Extended mesh]
+         	extended O(40 0 30) 	extended S(30 66 35) Z(69299)
+         FARM allocation scheme: BBM
+1xN006:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:44
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN006:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN006:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:45
+         ===============================
+
+1xN006:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN006:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN006:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 18 (local FI domains: 18, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN006:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN006:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN006:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN006:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:53
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN007:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:44
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(67 0 0) 	global S(43 23 64) Z(63295)
+         [Extended mesh]
+         	extended O(66 0 0) 	extended S(44 24 65) Z(68639)
+         FARM allocation scheme: BBM
+1xN007:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:44
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN007:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN007:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:45
+         ===============================
+
+1xN007:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN007:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN007:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN007:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN007:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN007:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN007:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:48
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN008:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:44
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(67 21 0) 	global S(43 45 33) Z(63854)
+         [Extended mesh]
+         	extended O(66 20 0) 	extended S(44 46 34) Z(68815)
+         FARM allocation scheme: BBM
+1xN008:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:44
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN008:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN008:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:44
+         ===============================
+
+1xN008:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN008:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN008:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN008:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN008:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN008:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN008:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:48
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN009:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:45
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(67 21 31) 	global S(43 45 33) Z(63854)
+         [Extended mesh]
+         	extended O(66 20 30) 	extended S(44 46 35) Z(70839)
+         FARM allocation scheme: BBM
+1xN009:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:45
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN009:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN009:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:45
+         ===============================
+
+1xN009:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN009:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN009:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 18 (local FI domains: 18, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN009:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN009:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN009:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN009:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:51
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN010:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:45
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(0 0 62) 	global S(56 27 33) Z(49895)
+         [Extended mesh]
+         	extended O(0 0 61) 	extended S(57 28 35) Z(55859)
+         FARM allocation scheme: BBM
+1xN010:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:45
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN010:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN010:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:45
+         ===============================
+
+1xN010:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN010:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN010:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 18 (local FI domains: 18, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN010:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN010:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN010:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN010:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:52
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN011:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:51
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(0 0 93) 	global S(56 27 33) Z(49895)
+         [Extended mesh]
+         	extended O(0 0 92) 	extended S(57 28 34) Z(54263)
+         FARM allocation scheme: BBM
+1xN011:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:51
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN011:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN011:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:51
+         ===============================
+
+1xN011:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN011:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN011:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN011:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN011:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN011:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN011:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:57
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN012:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:45
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(0 25 62) 	global S(56 41 22) Z(50511)
+         [Extended mesh]
+         	extended O(0 24 61) 	extended S(57 42 24) Z(57455)
+         FARM allocation scheme: BBM
+1xN012:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:45
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN012:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN012:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:45
+         ===============================
+
+1xN012:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN012:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN012:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN012:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN012:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN012:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN012:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:51
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN013:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:50
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(0 25 82) 	global S(29 41 44) Z(52315)
+         [Extended mesh]
+         	extended O(0 24 81) 	extended S(30 42 45) Z(56699)
+         FARM allocation scheme: BBM
+1xN013:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:50
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN013:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN013:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:50
+         ===============================
+
+1xN013:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN013:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN013:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 8 (local FI domains: 8, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN013:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN013:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN013:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN013:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:56
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN014:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:45
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(27 25 82) 	global S(29 41 44) Z(52315)
+         [Extended mesh]
+         	extended O(26 24 81) 	extended S(31 42 45) Z(58589)
+         FARM allocation scheme: BBM
+1xN014:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:45
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN014:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN014:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:45
+         ===============================
+
+1xN014:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN014:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN014:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN014:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN014:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN014:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN014:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:50
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN015:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:48
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(54 0 62) 	global S(56 27 33) Z(49895)
+         [Extended mesh]
+         	extended O(53 0 61) 	extended S(57 28 35) Z(55859)
+         FARM allocation scheme: BBM
+1xN015:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:48
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN015:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN015:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:48
+         ===============================
+
+1xN015:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN015:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN015:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 18 (local FI domains: 18, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN015:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN015:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN015:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN015:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:55
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN016:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:52
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(54 0 93) 	global S(56 27 33) Z(49895)
+         [Extended mesh]
+         	extended O(53 0 92) 	extended S(57 28 34) Z(54263)
+         FARM allocation scheme: BBM
+1xN016:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:52
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN016:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN016:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:52
+         ===============================
+
+1xN016:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN016:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN016:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN016:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN016:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN016:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN016:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:57
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN017:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:45
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(54 25 62) 	global S(56 41 22) Z(50511)
+         [Extended mesh]
+         	extended O(53 24 61) 	extended S(57 42 24) Z(57455)
+         FARM allocation scheme: BBM
+1xN017:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:45
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN017:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN017:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:45
+         ===============================
+
+1xN017:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN017:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN017:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN017:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN017:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN017:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN017:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:51
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN018:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:45
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(54 25 82) 	global S(29 41 44) Z(52315)
+         [Extended mesh]
+         	extended O(53 24 81) 	extended S(31 42 45) Z(58589)
+         FARM allocation scheme: BBM
+1xN018:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:45
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN018:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN018:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:45
+         ===============================
+
+1xN018:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN018:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN018:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 12 (local FI domains: 12, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN018:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN018:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN018:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN018:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:50
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+1xN019:  Version: 2020.0 Release from 2019-09-25 (change 724524) [Release]
+         Started @ 2025 Mar 18 (Tue):  19:12:49
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp, connectivity-tree]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         HEX Mesh information:
+         [Global mesh]
+         	global O(81 25 82) 	global S(29 41 44) Z(52315)
+         [Extended mesh]
+         	extended O(80 24 81) 	extended S(30 42 45) Z(56699)
+         FARM allocation scheme: BBM
+1xN019:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2025 Mar 18 (Tue):  19:12:49
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN019:  ======================================================
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0, sockets = 0
+          - num cores available   : 20
+          - num accessible procs  : 20
+          - num logical procs     : 20
+          - affinity (main thread): 1111111111 1111111111
+          - sockets               : 0
+          - potential cores       : 0,2,4,6,8,10,12,14,16,18
+          - affinity              : 1111111111
+          - active cores          : 0,2,4,6,8,10,12,14,16,18
+          - hyperthreading        : on
+          - allowed socket ids    : 0
+          - allowed core ids      : 0,2,4,6,8,10,12,14,16,18
+          - used mask (string)    : 1010101010 1010101010
+
+         ======================================================
+
+1xN019:  ===============================
+         Matrix computation (PBA)
+         	[PBA version: default]
+         Version 2020.0 (build 20190925)
+         PBA version 2019092520
+         2025 Mar 18 (Tue):  19:12:49
+         ===============================
+
+1xN019:  ---------------------------------------------
+         Used point accuracy enhancement value: 0.00%.
+         ---------------------------------------------
+
+1xN019:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001 and mesh geometry scale is 0.001
+1xN019:  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 8 (local FI domains: 8, dynamic: true)
+         cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN019:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         =============================================================
+
+1xN019:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 85.56% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 85.56
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN019:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN019:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2025 Mar 18 (Tue):  19:12:55
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+--------------------------------
+# of staircase filled cells: 0
+# of staircase filled areas: 0
+# of staircase filled edges: 0
+# of faces above fill limit: 0
+# of edges with FPBA topology: 0
+--------------------------------
+
+--------------------------------
+# of staircase filled cells: 0
+# of staircase filled areas: 0
+# of staircase filled edges: 0
+# of faces above fill limit: 0
+# of edges with FPBA topology: 0
+--------------------------------
+
+--------------------------------
+# of staircase filled cells: 0
+# of staircase filled areas: 0
+# of staircase filled edges: 0
+# of faces above fill limit: 0
+# of edges with FPBA topology: 0
+--------------------------------
+

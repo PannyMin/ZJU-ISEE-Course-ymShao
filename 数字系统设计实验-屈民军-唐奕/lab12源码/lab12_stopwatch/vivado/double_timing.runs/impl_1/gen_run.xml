@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1747633681">
+  <File Type="PWROPT-DCP" Name="double_timing_pwropt.dcp"/>
+  <File Type="ROUTE-PWR" Name="double_timing_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="double_timing.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="double_timing_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="double_timing_reports.tcl"/>
+  <File Type="BG-DRC" Name="double_timing.drc"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="double_timing_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="double_timing_timing_summary_init.rpt"/>
+  <File Type="OPT-HWDEF" Name="double_timing.hwdef"/>
+  <File Type="OPT-DCP" Name="double_timing_opt.dcp"/>
+  <File Type="OPT-DRC" Name="double_timing_drc_opted.rpt"/>
+  <File Type="OPT-TIMING" Name="double_timing_timing_summary_opted.rpt"/>
+  <File Type="PWROPT-DRC" Name="double_timing_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="double_timing_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="double_timing_placed.dcp"/>
+  <File Type="PLACE-IO" Name="double_timing_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="double_timing_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="double_timing_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="double_timing_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="double_timing_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="double_timing_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="double_timing_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="double_timing_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="double_timing_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="double_timing_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="double_timing_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="double_timing_drc_physopted.rpt"/>
+  <File Type="BG-BIT" Name="double_timing.bit"/>
+  <File Type="PHYSOPT-TIMING" Name="double_timing_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="double_timing_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="double_timing_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="double_timing_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="double_timing_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="double_timing_drc_routed.pb"/>
+  <File Type="BITSTR-MSK" Name="double_timing.msk"/>
+  <File Type="ROUTE-DRC-RPX" Name="double_timing_drc_routed.rpx"/>
+  <File Type="BG-BGN" Name="double_timing.bgn"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="double_timing_methodology_drc_routed.rpt"/>
+  <File Type="BITSTR-RBT" Name="double_timing.rbt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="double_timing_methodology_drc_routed.rpx"/>
+  <File Type="BG-BIN" Name="double_timing.bin"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="double_timing_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="double_timing_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="double_timing_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="double_timing_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="double_timing_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="double_timing_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="double_timing_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="double_timing_incremental_reuse_routed.rpt"/>
+  <File Type="RDI-RDI" Name="double_timing.vdi"/>
+  <File Type="ROUTE-CLK" Name="double_timing_clock_utilization_routed.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="double_timing_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="double_timing_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="double_timing_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="double_timing_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="double_timing_timing_summary_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="double_timing.nky"/>
+  <File Type="BITSTR-BMM" Name="double_timing_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="double_timing.mmi"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="double_timing.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="double_timing.sysdef"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../src/button_process/button_process_unit.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/button_process/control_0.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/double_timing/control_new.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/display/counter_4.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/timing/counter_bcd.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/button_process/counter_n.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/button_process/debouncer.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/display/decode4_7.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/button_process/dffre.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/display/display.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/display/edcoder_24.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/double_timing/mux_2to1.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/display/mux_4to1.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/button_process/pulse_width_converter.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/button_process/synchronizer.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/button_process/timer.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/timing/timing.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/double_timing/double_timing.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="double_timing"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../src/double_timing/double_timing.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PPRDIR/../src/double_timing/double_timing.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2017"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

@@ -1,0 +1,184 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/DigitalSystem/lab10_StudentID/sim/display
+vcounter_4
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 [?Yf4]NWZlL8>3dczbX763
+I;iQT_BANG@_VjVW1F6P[92
+Z1 dF:/DigitalSystem/lab10_StudentID/sim/StudentID
+w1745214431
+8F:/DigitalSystem/lab10_StudentID/src/counter_4.v
+FF:/DigitalSystem/lab10_StudentID/src/counter_4.v
+L0 1
+Z2 OL;L;10.4;61
+!s108 1747794962.001000
+!s107 F:/DigitalSystem/lab10_StudentID/src/counter_4.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/counter_4.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vcounter_n
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 Y60TbLR1]YoWd>KAM_j671
+Io0bm02i9:_Bo[;i2f=obZ2
+R1
+w1744610929
+8F:/DigitalSystem/lab10_StudentID/src/counter_n.v
+FF:/DigitalSystem/lab10_StudentID/src/counter_n.v
+L0 1
+R2
+!s108 1747794962.038000
+!s107 F:/DigitalSystem/lab10_StudentID/src/counter_n.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/counter_n.v|
+!i113 0
+R3
+vCyclic_shifter
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 EHCm6?_g>DjJoZOUK3LoV3
+I;f?_MYQah@=?PW8aHYUa50
+R1
+w1744613581
+8F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v
+FF:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v
+L0 1
+R2
+!s108 1747794962.084000
+!s107 F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/Cyclic_shifter.v|
+!i113 0
+R3
+n@cyclic_shifter
+vdecode4_7
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 Xm[1:8X[N^;NeNKOLDSJJ3
+IW=PeA6HbFNnOOa[Xj`d4a1
+R1
+w1747537603
+8F:/DigitalSystem/lab10_StudentID/src/decode4_7.v
+FF:/DigitalSystem/lab10_StudentID/src/decode4_7.v
+L0 1
+R2
+!s108 1747794962.120000
+!s107 F:/DigitalSystem/lab10_StudentID/src/decode4_7.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/decode4_7.v|
+!i113 0
+R3
+vdisplay
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 1za5Qm9ZLWA7JeR[fJSb50
+I2P9]MNNoCIDC;cFh3KbgA2
+R1
+w1746260298
+8F:/DigitalSystem/lab10_StudentID/src/display.v
+FF:/DigitalSystem/lab10_StudentID/src/display.v
+L0 1
+R2
+!s108 1747794962.155000
+!s107 F:/DigitalSystem/lab10_StudentID/src/display.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/display.v|
+!i113 0
+R3
+vedcoder_24
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 RBA9glkeUKGAd?ZM<<Yoo2
+IjA`=m6JjVRJKF:?9?H?Fl3
+R1
+w1745216230
+8F:/DigitalSystem/lab10_StudentID/src/edcoder_24.v
+FF:/DigitalSystem/lab10_StudentID/src/edcoder_24.v
+L0 1
+R2
+!s108 1747794962.192000
+!s107 F:/DigitalSystem/lab10_StudentID/src/edcoder_24.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/edcoder_24.v|
+!i113 0
+R3
+vmux_4to1
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 bN@=oV5dXU@E6lEKgz7^V1
+I8LmEDnn^GlT<^3:z:4DbQ2
+R1
+w1745215238
+8F:/DigitalSystem/lab10_StudentID/src/mux_4to1.v
+FF:/DigitalSystem/lab10_StudentID/src/mux_4to1.v
+L0 1
+R2
+!s108 1747794961.819000
+!s107 F:/DigitalSystem/lab10_StudentID/src/mux_4to1.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/mux_4to1.v|
+!i113 0
+R3
+vStudentID
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 e50_Rfk6k;RecbI;V?YLd2
+IkG9I@O0l2B`2RPQDfWg1`2
+R1
+w1745736435
+8F:/DigitalSystem/lab10_StudentID/src/StudentID.v
+FF:/DigitalSystem/lab10_StudentID/src/StudentID.v
+L0 1
+R2
+!s108 1747794961.896000
+!s107 F:/DigitalSystem/lab10_StudentID/src/StudentID.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/StudentID.v|
+!i113 0
+R3
+n@student@i@d
+vStudentID_tb_v
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 ^SIgf]>kYoA]9@LY[bj853
+IcaDiaAlnl<:iAKQZD_mj^2
+R1
+w1708389391
+8F:/DigitalSystem/lab10_StudentID/src/StudentID_tb.v
+FF:/DigitalSystem/lab10_StudentID/src/StudentID_tb.v
+L0 14
+R2
+!s108 1747794961.959000
+!s107 F:/DigitalSystem/lab10_StudentID/src/StudentID_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab10_StudentID/src/StudentID_tb.v|
+!i113 0
+R3
+n@student@i@d_tb_v

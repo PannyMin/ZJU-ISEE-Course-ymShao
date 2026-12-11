@@ -1,0 +1,181 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/modeltech64_10.4/examples
+vbutton_press_tb
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 h]_DNj;>@MadfTQT@:TPg2
+I>1:k]o:4j4ioDBakzSHYI3
+Z1 dF:/DigitalSystem/lab11_botton_process_unit/sim/button_process_unit
+w1747142747
+8F:/DigitalSystem/lab11_botton_process_unit/src/button_process_unit_tb.v
+FF:/DigitalSystem/lab11_botton_process_unit/src/button_process_unit_tb.v
+L0 3
+Z2 OL;L;10.4;61
+!s108 1747142763.962000
+!s107 F:/DigitalSystem/lab11_botton_process_unit/src/button_process_unit_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab11_botton_process_unit/src/button_process_unit_tb.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vbutton_process_unit
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 ^jok0mjK7lafaWGKlN;SL0
+IZT>UL0=73][<A8FHTQlQB2
+R1
+w1745908241
+8F:/DigitalSystem/lab11_botton_process_unit/src/button_process_unit.v
+FF:/DigitalSystem/lab11_botton_process_unit/src/button_process_unit.v
+L0 1
+R2
+!s108 1745925689.249000
+!s107 F:/DigitalSystem/lab11_botton_process_unit/src/button_process_unit.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab11_botton_process_unit/src/button_process_unit.v|
+!i113 0
+R3
+vcontrol
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 1W=I:L^mnhT_cc;>H4GIE2
+I^Gg>3R]Q^1`IMb9k03@Nh2
+R1
+w1745911123
+8F:/DigitalSystem/lab11_botton_process_unit/src/control.v
+FF:/DigitalSystem/lab11_botton_process_unit/src/control.v
+L0 1
+R2
+!s108 1745925689.314000
+!s107 F:/DigitalSystem/lab11_botton_process_unit/src/control.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab11_botton_process_unit/src/control.v|
+!i113 0
+R3
+vcounter_n
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 Y60TbLR1]YoWd>KAM_j671
+I:4VniA?H45lQDV:<9i0eL2
+R1
+w1744032455
+8F:/DigitalSystem/lab11_botton_process_unit/src/counter_n.v
+FF:/DigitalSystem/lab11_botton_process_unit/src/counter_n.v
+L0 1
+R2
+!s108 1745925689.351000
+!s107 F:/DigitalSystem/lab11_botton_process_unit/src/counter_n.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab11_botton_process_unit/src/counter_n.v|
+!i113 0
+R3
+vdebouncer
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 3hB0ic5`U:Ee;C^89Kn4l2
+I85[:<I^B2OU`2LnmADQVL3
+R1
+w1745910543
+8F:/DigitalSystem/lab11_botton_process_unit/src/debouncer.v
+FF:/DigitalSystem/lab11_botton_process_unit/src/debouncer.v
+L0 1
+R2
+!s108 1745925689.386000
+!s107 F:/DigitalSystem/lab11_botton_process_unit/src/debouncer.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab11_botton_process_unit/src/debouncer.v|
+!i113 0
+R3
+vdffre
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 amWIh<dQedVhOZe^N@LS^0
+IF?]Fn:XQ`ZQ7gn]>KCMYK2
+R1
+w1743406452
+8F:/DigitalSystem/lab11_botton_process_unit/src/dffre.v
+FF:/DigitalSystem/lab11_botton_process_unit/src/dffre.v
+L0 1
+R2
+!s108 1745925689.423000
+!s107 F:/DigitalSystem/lab11_botton_process_unit/src/dffre.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab11_botton_process_unit/src/dffre.v|
+!i113 0
+R3
+vpulse_width_converter
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 QJ4;khm?k3Z4=Im;IJRPn3
+IM3<X`4bVEUIlUa3^[eWME1
+R1
+w1745820330
+8F:/DigitalSystem/lab11_botton_process_unit/src/pulse_width_converter.v
+FF:/DigitalSystem/lab11_botton_process_unit/src/pulse_width_converter.v
+L0 1
+R2
+!s108 1745925689.459000
+!s107 F:/DigitalSystem/lab11_botton_process_unit/src/pulse_width_converter.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab11_botton_process_unit/src/pulse_width_converter.v|
+!i113 0
+R3
+vsynchronizer
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 :eLP?Onk098nln]zA2^VC3
+IVJ@F8J3lPj?ao]PPkCW5]1
+R1
+w1745908893
+8F:/DigitalSystem/lab11_botton_process_unit/src/synchronizer.v
+FF:/DigitalSystem/lab11_botton_process_unit/src/synchronizer.v
+L0 1
+R2
+!s108 1745925689.506000
+!s107 F:/DigitalSystem/lab11_botton_process_unit/src/synchronizer.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab11_botton_process_unit/src/synchronizer.v|
+!i113 0
+R3
+vtimer
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 X;lmlTPAU@Ei>hmbMgjRV1
+IlGhilRQXf_dkaV[H`Yh2d2
+R1
+w1744032632
+8F:/DigitalSystem/lab11_botton_process_unit/src/timer.v
+FF:/DigitalSystem/lab11_botton_process_unit/src/timer.v
+L0 1
+R2
+!s108 1745925689.542000
+!s107 F:/DigitalSystem/lab11_botton_process_unit/src/timer.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/DigitalSystem/lab11_botton_process_unit/src/timer.v|
+!i113 0
+R3

@@ -1,0 +1,73 @@
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
+| Date         : Sat May  3 20:32:12 2025
+| Host         : sym running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file stopwatch_control_sets_placed.rpt
+| Design       : stopwatch
+| Device       : xc7a35t
+--------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Flip-Flop Distribution
+3. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    10 |
+| Unused register locations in slices containing registers |    34 |
++----------------------------------------------------------+-------+
+
+
+2. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               5 |            3 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              37 |           11 |
+| Yes          | No                    | No                     |               8 |            3 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              20 |            6 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+3. Detailed Control Set Information
+-----------------------------------
+
++----------------+---------------------------------------+------------------------------------------+------------------+----------------+
+|  Clock Signal  |             Enable Signal             |             Set/Reset Signal             | Slice Load Count | Bel Load Count |
++----------------+---------------------------------------+------------------------------------------+------------------+----------------+
+|  clk_IBUF_BUFG |                                       | reset_IBUF                               |                2 |              4 |
+|  clk_IBUF_BUFG | bpu_inst/debouncer_inst/div1/E[0]     | bpu_inst/debouncer_inst/con/SR[0]        |                1 |              4 |
+|  clk_IBUF_BUFG | control_inst/E[0]                     | control_inst/SR[0]                       |                1 |              4 |
+|  clk_IBUF_BUFG | control_inst/q_reg[4][0]              | timing_inst/c2/counter2/SR[0]            |                1 |              4 |
+|  clk_IBUF_BUFG | timing_inst/c2/counter1/E[0]          | control_inst/SR[0]                       |                1 |              4 |
+|  clk_IBUF_BUFG | timing_inst/c2/counter1/q_reg[4]_1[0] | timing_inst/c2/counter2/SR[0]            |                2 |              4 |
+|  clk_IBUF_BUFG |                                       |                                          |                3 |              5 |
+|  clk_IBUF_BUFG | cou1/pulse400Hz                       |                                          |                3 |              8 |
+|  clk_IBUF_BUFG |                                       | bpu_inst/debouncer_inst/div1/q_reg[17]_0 |                4 |             16 |
+|  clk_IBUF_BUFG |                                       | cou1/pulse400Hz                          |                5 |             17 |
++----------------+---------------------------------------+------------------------------------------+------------------+----------------+
+
+
++--------+-----------------------+
+| Fanout | Number of ControlSets |
++--------+-----------------------+
+| 4      |                     6 |
+| 5      |                     1 |
+| 8      |                     1 |
+| 16+    |                     2 |
++--------+-----------------------+
+
+

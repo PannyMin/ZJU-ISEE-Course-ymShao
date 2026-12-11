@@ -1,0 +1,43 @@
+F:/DigitalSystem/lab10_StudentID/src/decode4_7.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab10_StudentID/src/decode4_7.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module decode4_7
+
+Top level modules:
+	decode4_7
+
+} {} {}} F:/DigitalSystem/lab10_StudentID/src/display.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab10_StudentID/src/display.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module display
+
+Top level modules:
+	display
+
+} {} {}} F:/DigitalSystem/lab10_StudentID/src/counter_4.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab10_StudentID/src/counter_4.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module counter_4
+
+Top level modules:
+	counter_4
+
+} {} {}} {F:/DigitalSystem/lab10_StudentID/src/display_tb .v} {1 {vlog -work work -vopt -stats=none {F:/DigitalSystem/lab10_StudentID/src/display_tb .v}
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module display_tb_v
+
+Top level modules:
+	display_tb_v
+
+} {} {}} F:/DigitalSystem/lab10_StudentID/src/edcoder_24.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab10_StudentID/src/edcoder_24.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module edcoder_24
+
+Top level modules:
+	edcoder_24
+
+} {} {}} F:/DigitalSystem/lab10_StudentID/src/mux_4to1.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab10_StudentID/src/mux_4to1.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module mux_4to1
+
+Top level modules:
+	mux_4to1
+
+} {} {}}

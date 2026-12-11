@@ -1,0 +1,15 @@
+F:/DigitalSystem/lab7_time12s/src/rs.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab7_time12s/src/rs.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module rsff
+
+Top level modules:
+	rsff
+
+} {} {}} F:/DigitalSystem/lab7_time12s/src/rs_tb.v {1 {vlog -work work -vopt -stats=none F:/DigitalSystem/lab7_time12s/src/rs_tb.v
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+-- Compiling module rs_tb_v
+
+Top level modules:
+	rs_tb_v
+
+} {} {}}
